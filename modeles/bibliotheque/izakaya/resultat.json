@@ -1,0 +1,44 @@
+{
+  "recherche": "izakaya",
+  "notes": [
+    "Poly Haven : 0 modèle(s).",
+    "Sketchfab : 5 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Izakaya - Low Poly Building",
+      "dossier": "sketchfab-izakaya-low-poly-building-3f43e5",
+      "licence": "CC BY",
+      "auteur": "BenMaher",
+      "page": "https://sketchfab.com/3d-models/none-3f43e5429171408e9bd19553ea813364"
+    },
+    {
+      "nom": "Izakaya",
+      "dossier": "sketchfab-izakaya-673ea0",
+      "licence": "CC BY",
+      "auteur": "batata",
+      "page": "https://sketchfab.com/3d-models/none-673ea0f959e4401f80f052ba392b56e8"
+    },
+    {
+      "nom": "Japanese neon sign (low poly, background)",
+      "dossier": "sketchfab-japanese-neon-sign-low-poly-background-0d4c86",
+      "licence": "CC BY",
+      "auteur": "YD Visual",
+      "page": "https://sketchfab.com/3d-models/none-0d4c860b503b43e2b6cd5c77968bf7a2"
+    },
+    {
+      "nom": "Fox related Japanese izakaya accessories set 3",
+      "dossier": "sketchfab-fox-related-japanese-izakaya-accessories-set-3-01bd55",
+      "licence": "CC BY",
+      "auteur": "batata",
+      "page": "https://sketchfab.com/3d-models/none-01bd554521044339adcd2bf746ef13ba"
+    },
+    {
+      "nom": "Fox related Japanese izakaya accessories set 2",
+      "dossier": "sketchfab-fox-related-japanese-izakaya-accessories-set-2-f1fc3d",
+      "licence": "CC BY",
+      "auteur": "batata",
+      "page": "https://sketchfab.com/3d-models/none-f1fc3dee676f4999af6ea7d6b4d553fd"
+    }
+  ]
+}
