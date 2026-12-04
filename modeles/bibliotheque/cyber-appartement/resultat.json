@@ -1,0 +1,58 @@
+{
+  "recherche": "sci-fi apartment interior",
+  "notes": [
+    "Poly Haven : 6 modèle(s).",
+    "Sketchfab : 1 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Ottoman 01",
+      "dossier": "polyhaven-ottoman-01",
+      "licence": "CC0",
+      "auteur": "Caspian Fortune",
+      "page": "https://polyhaven.com/a/Ottoman_01"
+    },
+    {
+      "nom": "Modern Ceiling Lamp 01",
+      "dossier": "polyhaven-modern-ceiling-lamp-01",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/modern_ceiling_lamp_01"
+    },
+    {
+      "nom": "Mid Century Lounge Chair",
+      "dossier": "polyhaven-mid-century-lounge-chair",
+      "licence": "CC0",
+      "auteur": "Kuutti Siitonen",
+      "page": "https://polyhaven.com/a/mid_century_lounge_chair"
+    },
+    {
+      "nom": "Side Table 01",
+      "dossier": "polyhaven-side-table-01",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/side_table_01"
+    },
+    {
+      "nom": "Ceiling Fan",
+      "dossier": "polyhaven-ceiling-fan",
+      "licence": "CC0",
+      "auteur": "Ulan Cabanilla",
+      "page": "https://polyhaven.com/a/ceiling_fan"
+    },
+    {
+      "nom": "Modular Urban Apartments Facade",
+      "dossier": "polyhaven-modular-urban-apartments-facade",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/modular_urban_apartments_facade"
+    },
+    {
+      "nom": "Kanna Chillmaster",
+      "dossier": "sketchfab-kanna-chillmaster-1ce6b1",
+      "licence": "CC BY",
+      "auteur": "KING MUFFIN",
+      "page": "https://sketchfab.com/3d-models/none-1ce6b1f309374f298f06d26ee9901087"
+    }
+  ]
+}
