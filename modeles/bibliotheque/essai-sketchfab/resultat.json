@@ -1,0 +1,51 @@
+{
+  "recherche": "arabian lantern",
+  "notes": [
+    "Poly Haven : 3 modèle(s).",
+    "Sketchfab : 3 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Lantern 01",
+      "dossier": "polyhaven-lantern-01",
+      "licence": "CC0",
+      "auteur": "Rajil Jose Macatangay",
+      "page": "https://polyhaven.com/a/Lantern_01"
+    },
+    {
+      "nom": "Wooden Lantern 01",
+      "dossier": "polyhaven-wooden-lantern-01",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/wooden_lantern_01"
+    },
+    {
+      "nom": "Brass Diya Lantern",
+      "dossier": "polyhaven-brass-diya-lantern",
+      "licence": "CC0",
+      "auteur": "Bhargav Kubal",
+      "page": "https://polyhaven.com/a/brass_diya_lantern"
+    },
+    {
+      "nom": "Ornate Islamic Arabian lantern lamp Hanging 2",
+      "dossier": "sketchfab-ornate-islamic-arabian-lantern-lamp-hanging-2-35ccc8",
+      "licence": "CC BY",
+      "auteur": "Kemo graphics",
+      "page": "https://sketchfab.com/3d-models/none-35ccc83ccc514982848a4f7f7adbc00c"
+    },
+    {
+      "nom": "Ornate Islamic Arabian lantern lamp Hanging",
+      "dossier": "sketchfab-ornate-islamic-arabian-lantern-lamp-hanging-493615",
+      "licence": "CC BY",
+      "auteur": "Kemo graphics",
+      "page": "https://sketchfab.com/3d-models/none-4936156b05734b09bc3b0404c1ce8fd9"
+    },
+    {
+      "nom": "Arabian Hanging Lamps",
+      "dossier": "sketchfab-arabian-hanging-lamps-c8eafb",
+      "licence": "CC BY",
+      "auteur": "cha",
+      "page": "https://sketchfab.com/3d-models/none-c8eafb62343b4d258f0480af923f3e91"
+    }
+  ]
+}
