@@ -1,0 +1,65 @@
+{
+  "recherche": "pool table",
+  "notes": [
+    "Poly Haven : 4 modèle(s).",
+    "Sketchfab : 4 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Wooden Table 02",
+      "dossier": "polyhaven-wooden-table-02",
+      "licence": "CC0",
+      "auteur": "Serhii Khromov",
+      "page": "https://polyhaven.com/a/wooden_table_02"
+    },
+    {
+      "nom": "Chess Set",
+      "dossier": "polyhaven-chess-set",
+      "licence": "CC0",
+      "auteur": "Riley Queen",
+      "page": "https://polyhaven.com/a/chess_set"
+    },
+    {
+      "nom": "Round Wooden Table 01",
+      "dossier": "polyhaven-round-wooden-table-01",
+      "licence": "CC0",
+      "auteur": "Ulan Cabanilla",
+      "page": "https://polyhaven.com/a/round_wooden_table_01"
+    },
+    {
+      "nom": "Gothic Cabinet 01",
+      "dossier": "polyhaven-gothiccabinet-01",
+      "licence": "CC0",
+      "auteur": "Kirill Sannikov",
+      "page": "https://polyhaven.com/a/GothicCabinet_01"
+    },
+    {
+      "nom": "Pool Table",
+      "dossier": "sketchfab-pool-table-4dcb0e",
+      "licence": "CC BY",
+      "auteur": "Pieter Ferreira",
+      "page": "https://sketchfab.com/3d-models/none-4dcb0e9d6802443fb4f8ea8ff79c2dc4"
+    },
+    {
+      "nom": "Pool Table Traditional",
+      "dossier": "sketchfab-pool-table-traditional-e0b938",
+      "licence": "CC BY",
+      "auteur": "fizyman",
+      "page": "https://sketchfab.com/3d-models/none-e0b938c0c2e74eb794a49ebde2543977"
+    },
+    {
+      "nom": "Pool Table - Billiard Table with Cues and Balls",
+      "dossier": "sketchfab-pool-table-billiard-table-with-cues-and-balls-22c70c",
+      "licence": "CC BY",
+      "auteur": "Mark Peters",
+      "page": "https://sketchfab.com/3d-models/none-22c70c00209d4fd1a009f9814f239460"
+    },
+    {
+      "nom": "Pool Table (Animation)",
+      "dossier": "sketchfab-pool-table-animation-0f2ae1",
+      "licence": "CC BY",
+      "auteur": "Yanez Designs",
+      "page": "https://sketchfab.com/3d-models/none-0f2ae181a2dd4b00a6ec25073692037f"
+    }
+  ]
+}
