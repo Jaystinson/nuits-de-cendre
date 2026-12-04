@@ -1,0 +1,58 @@
+{
+  "recherche": "dj booth",
+  "notes": [
+    "Poly Haven : 3 modèle(s).",
+    "Sketchfab : 4 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Pipe Wrench",
+      "dossier": "polyhaven-pipe-wrench",
+      "licence": "CC0",
+      "auteur": "Will Evarts",
+      "page": "https://polyhaven.com/a/pipe_wrench"
+    },
+    {
+      "nom": "Adjustable Wrench",
+      "dossier": "polyhaven-adjustable-wrench",
+      "licence": "CC0",
+      "auteur": "Mateusz Sadek",
+      "page": "https://polyhaven.com/a/adjustable_wrench"
+    },
+    {
+      "nom": "Tongue & Groove Pliers",
+      "dossier": "polyhaven-tongue-groove-pliers",
+      "licence": "CC0",
+      "auteur": "BKS",
+      "page": "https://polyhaven.com/a/tongue_groove_pliers"
+    },
+    {
+      "nom": "DJ Booth (small)",
+      "dossier": "sketchfab-dj-booth-small-2ffaee",
+      "licence": "CC BY",
+      "auteur": "Miguelangelo Rosario",
+      "page": "https://sketchfab.com/3d-models/none-2ffaee93218c40c2a998f5b93094d4f6"
+    },
+    {
+      "nom": "DJ Booth",
+      "dossier": "sketchfab-dj-booth-75a31c",
+      "licence": "CC BY",
+      "auteur": "nyu_grad_alley_2020",
+      "page": "https://sketchfab.com/3d-models/none-75a31c03425d44209e3af4c220a08b30"
+    },
+    {
+      "nom": "DJ Booth",
+      "dossier": "sketchfab-dj-booth-737e02",
+      "licence": "CC BY",
+      "auteur": "SimonSohneg",
+      "page": "https://sketchfab.com/3d-models/none-737e022ff8c34918a516fe2444b69583"
+    },
+    {
+      "nom": "Tribal Dj Booth",
+      "dossier": "sketchfab-tribal-dj-booth-953b53",
+      "licence": "CC BY",
+      "auteur": "djfreefall",
+      "page": "https://sketchfab.com/3d-models/none-953b53b851534c79bf3492064050a38a"
+    }
+  ]
+}
