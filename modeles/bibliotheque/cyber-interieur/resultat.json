@@ -1,0 +1,107 @@
+{
+  "recherche": "cyberpunk interior",
+  "notes": [
+    "Poly Haven : 6 modèle(s).",
+    "Sketchfab : 8 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Ottoman 01",
+      "dossier": "polyhaven-ottoman-01",
+      "licence": "CC0",
+      "auteur": "Caspian Fortune",
+      "page": "https://polyhaven.com/a/Ottoman_01"
+    },
+    {
+      "nom": "Modern Ceiling Lamp 01",
+      "dossier": "polyhaven-modern-ceiling-lamp-01",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/modern_ceiling_lamp_01"
+    },
+    {
+      "nom": "Mid Century Lounge Chair",
+      "dossier": "polyhaven-mid-century-lounge-chair",
+      "licence": "CC0",
+      "auteur": "Kuutti Siitonen",
+      "page": "https://polyhaven.com/a/mid_century_lounge_chair"
+    },
+    {
+      "nom": "Side Table 01",
+      "dossier": "polyhaven-side-table-01",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/side_table_01"
+    },
+    {
+      "nom": "Ceiling Fan",
+      "dossier": "polyhaven-ceiling-fan",
+      "licence": "CC0",
+      "auteur": "Ulan Cabanilla",
+      "page": "https://polyhaven.com/a/ceiling_fan"
+    },
+    {
+      "nom": "Wall Clock",
+      "dossier": "polyhaven-wall-clock",
+      "licence": "CC0",
+      "auteur": "PierreB3D",
+      "page": "https://polyhaven.com/a/wall_clock"
+    },
+    {
+      "nom": "Modern apartment interior",
+      "dossier": "sketchfab-modern-apartment-interior-400c90",
+      "licence": "CC BY",
+      "auteur": "Katydid",
+      "page": "https://sketchfab.com/3d-models/none-400c9069181a4342a7142433dfa3466e"
+    },
+    {
+      "nom": "Turtle Cyberpunk - #FantasyIslandChallenge",
+      "dossier": "sketchfab-turtle-cyberpunk-fantasyislandchallenge-972336",
+      "licence": "CC BY",
+      "auteur": "Maxim Lukyanov",
+      "page": "https://sketchfab.com/3d-models/none-97233672fcaf4081bbab19dea3b2fee3"
+    },
+    {
+      "nom": "G1 Cyberpunk Building",
+      "dossier": "sketchfab-g1-cyberpunk-building-2c0bfa",
+      "licence": "CC BY",
+      "auteur": "AL3K",
+      "page": "https://sketchfab.com/3d-models/none-2c0bfaf01ac3433181acd6e59ce47119"
+    },
+    {
+      "nom": "Hyrule Castle Interior",
+      "dossier": "sketchfab-hyrule-castle-interior-4f219b",
+      "licence": "CC BY",
+      "auteur": "Pasha",
+      "page": "https://sketchfab.com/3d-models/none-4f219bcb8e924d4d9102a440f21bfc9e"
+    },
+    {
+      "nom": "BMW Central Building with interior",
+      "dossier": "sketchfab-bmw-central-building-with-interior-a11cd1",
+      "licence": "CC BY",
+      "auteur": "cyberpunk#3057",
+      "page": "https://sketchfab.com/3d-models/none-a11cd146af154b79925c2008660fe2b5"
+    },
+    {
+      "nom": "Cyberpunk Interior Wall, #PBR#",
+      "dossier": "sketchfab-cyberpunk-interior-wall-pbr-6673b4",
+      "licence": "CC BY",
+      "auteur": "yronthal",
+      "page": "https://sketchfab.com/3d-models/none-6673b4201f304574856e383035d22dfa"
+    },
+    {
+      "nom": "Brutalist Interior [Baked]",
+      "dossier": "sketchfab-brutalist-interior-baked-d1d02e",
+      "licence": "CC BY",
+      "auteur": "abhayexe",
+      "page": "https://sketchfab.com/3d-models/none-d1d02e42a87b41b18bd9bf4939f490a5"
+    },
+    {
+      "nom": "Cyberpunk Pilot Seat",
+      "dossier": "sketchfab-cyberpunk-pilot-seat-481dc1",
+      "licence": "CC BY",
+      "auteur": "apelsinka29070",
+      "page": "https://sketchfab.com/3d-models/none-481dc1788e844041b471794ca2639394"
+    }
+  ]
+}
