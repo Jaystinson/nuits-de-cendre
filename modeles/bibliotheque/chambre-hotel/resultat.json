@@ -1,0 +1,93 @@
+{
+  "recherche": "hotel room",
+  "notes": [
+    "Poly Haven : 6 modèle(s).",
+    "Sketchfab : 6 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Rubber Duck Toy",
+      "dossier": "polyhaven-rubber-duck-toy",
+      "licence": "CC0",
+      "auteur": "Plat251",
+      "page": "https://polyhaven.com/a/rubber_duck_toy"
+    },
+    {
+      "nom": "Ottoman 01",
+      "dossier": "polyhaven-ottoman-01",
+      "licence": "CC0",
+      "auteur": "Caspian Fortune",
+      "page": "https://polyhaven.com/a/Ottoman_01"
+    },
+    {
+      "nom": "Mid Century Lounge Chair",
+      "dossier": "polyhaven-mid-century-lounge-chair",
+      "licence": "CC0",
+      "auteur": "Kuutti Siitonen",
+      "page": "https://polyhaven.com/a/mid_century_lounge_chair"
+    },
+    {
+      "nom": "Side Table 01",
+      "dossier": "polyhaven-side-table-01",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/side_table_01"
+    },
+    {
+      "nom": "Modern Wooden Cabinet",
+      "dossier": "polyhaven-modern-wooden-cabinet",
+      "licence": "CC0",
+      "auteur": "Patrik Pangerl",
+      "page": "https://polyhaven.com/a/modern_wooden_cabinet"
+    },
+    {
+      "nom": "School Desk 01",
+      "dossier": "polyhaven-schooldesk-01",
+      "licence": "CC0",
+      "auteur": "Ethan Place",
+      "page": "https://polyhaven.com/a/SchoolDesk_01"
+    },
+    {
+      "nom": "Vintage hotel room photoscan",
+      "dossier": "sketchfab-vintage-hotel-room-photoscan-a95685",
+      "licence": "CC BY",
+      "auteur": "RobenSikk",
+      "page": "https://sketchfab.com/3d-models/none-a956859027cc4545b33c901023eec548"
+    },
+    {
+      "nom": "Hotel Room",
+      "dossier": "sketchfab-hotel-room-f35223",
+      "licence": "CC BY",
+      "auteur": "defiat11",
+      "page": "https://sketchfab.com/3d-models/none-f35223dfb97a43b7900e5707eb495532"
+    },
+    {
+      "nom": "Hotel Room",
+      "dossier": "sketchfab-hotel-room-057f63",
+      "licence": "CC BY",
+      "auteur": "jtressle",
+      "page": "https://sketchfab.com/3d-models/none-057f63f01187480882aa8ea3ee782077"
+    },
+    {
+      "nom": "Hotel-room",
+      "dossier": "sketchfab-hotel-room-270ecf",
+      "licence": "CC BY",
+      "auteur": "deankagura",
+      "page": "https://sketchfab.com/3d-models/none-270ecfcb388040d4ba11df340589ebb6"
+    },
+    {
+      "nom": "Hotel Room Ege Carpets Velour",
+      "dossier": "sketchfab-hotel-room-ege-carpets-velour-e390f7",
+      "licence": "CC BY",
+      "auteur": "Aaron Openshaw",
+      "page": "https://sketchfab.com/3d-models/none-e390f745bbcd41749e74b5d103785057"
+    },
+    {
+      "nom": "Singapore Carlton City room 2603",
+      "dossier": "sketchfab-singapore-carlton-city-room-2603-520d31",
+      "licence": "CC BY",
+      "auteur": "tosolini",
+      "page": "https://sketchfab.com/3d-models/none-520d3102fd45449695acf559da137d33"
+    }
+  ]
+}
