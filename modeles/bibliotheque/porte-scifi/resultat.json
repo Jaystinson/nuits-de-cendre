@@ -1,0 +1,79 @@
+{
+  "recherche": "sci-fi door",
+  "notes": [
+    "Poly Haven : 5 modèle(s).",
+    "Sketchfab : 5 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Grass Medium 01",
+      "dossier": "polyhaven-grass-medium-01",
+      "licence": "CC0",
+      "auteur": "Rob Tuytel, Rico Cilliers",
+      "page": "https://polyhaven.com/a/grass_medium_01"
+    },
+    {
+      "nom": "Grass Bermuda 01",
+      "dossier": "polyhaven-grass-bermuda-01",
+      "licence": "CC0",
+      "auteur": "Rico Cilliers",
+      "page": "https://polyhaven.com/a/grass_bermuda_01"
+    },
+    {
+      "nom": "Rock Moss Set 02",
+      "dossier": "polyhaven-rock-moss-set-02",
+      "licence": "CC0",
+      "auteur": "Kless Gyzen",
+      "page": "https://polyhaven.com/a/rock_moss_set_02"
+    },
+    {
+      "nom": "Rock Moss Set 01",
+      "dossier": "polyhaven-rock-moss-set-01",
+      "licence": "CC0",
+      "auteur": "Kless Gyzen",
+      "page": "https://polyhaven.com/a/rock_moss_set_01"
+    },
+    {
+      "nom": "Fern 02",
+      "dossier": "polyhaven-fern-02",
+      "licence": "CC0",
+      "auteur": "Rob Tuytel, Rico Cilliers",
+      "page": "https://polyhaven.com/a/fern_02"
+    },
+    {
+      "nom": "Round Watertight Door Panel",
+      "dossier": "sketchfab-round-watertight-door-panel-831a04",
+      "licence": "CC0",
+      "auteur": "Stuffin3D.com",
+      "page": "https://sketchfab.com/3d-models/none-831a04d4f8ff4650885e3ff19b0c6673"
+    },
+    {
+      "nom": "Sci fi door",
+      "dossier": "sketchfab-sci-fi-door-a6d098",
+      "licence": "CC BY",
+      "auteur": "shadowkillering",
+      "page": "https://sketchfab.com/3d-models/none-a6d098efb01b4211a0c2f96268061586"
+    },
+    {
+      "nom": "Sci-fi Door (high poly)",
+      "dossier": "sketchfab-sci-fi-door-high-poly-2e8c61",
+      "licence": "CC BY",
+      "auteur": "Scarecrow_original",
+      "page": "https://sketchfab.com/3d-models/none-2e8c613214144d12bce416ce437614d6"
+    },
+    {
+      "nom": "SCI-FI Door",
+      "dossier": "sketchfab-sci-fi-door-c6a6ef",
+      "licence": "CC BY",
+      "auteur": "clearsky5201314",
+      "page": "https://sketchfab.com/3d-models/none-c6a6ef337b6c4f51ba68c2f0708c9622"
+    },
+    {
+      "nom": "Sci-fi Door Model",
+      "dossier": "sketchfab-sci-fi-door-model-93b22a",
+      "licence": "CC BY",
+      "auteur": "Jonathan",
+      "page": "https://sketchfab.com/3d-models/none-93b22a4e263e4cfc88dc6c15fc3d3ffe"
+    }
+  ]
+}
