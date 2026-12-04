@@ -1,0 +1,79 @@
+{
+  "recherche": "arcade machine",
+  "notes": [
+    "Poly Haven : 4 modèle(s).",
+    "Sketchfab : 6 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Lubricant Spray",
+      "dossier": "polyhaven-lubricant-spray",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/lubricant_spray"
+    },
+    {
+      "nom": "Ammo Box",
+      "dossier": "polyhaven-ammo-box",
+      "licence": "CC0",
+      "auteur": "DanKit",
+      "page": "https://polyhaven.com/a/ammo_box"
+    },
+    {
+      "nom": "Drill Press 01",
+      "dossier": "polyhaven-drill-press-01",
+      "licence": "CC0",
+      "auteur": "Viktor",
+      "page": "https://polyhaven.com/a/drill_press_01"
+    },
+    {
+      "nom": "Overhead Crane",
+      "dossier": "polyhaven-overhead-crane",
+      "licence": "CC0",
+      "auteur": "Timothy3D",
+      "page": "https://polyhaven.com/a/overhead_crane"
+    },
+    {
+      "nom": "Arcade Machine",
+      "dossier": "sketchfab-arcade-machine-69409b",
+      "licence": "CC BY",
+      "auteur": "Erdem Dağdelen",
+      "page": "https://sketchfab.com/3d-models/none-69409b165c2c418c8f78a5b32cec5c02"
+    },
+    {
+      "nom": "Arcade machine",
+      "dossier": "sketchfab-arcade-machine-aeaadc",
+      "licence": "CC BY",
+      "auteur": "ion_omat",
+      "page": "https://sketchfab.com/3d-models/none-aeaadc92e09842078d464d619ff5864a"
+    },
+    {
+      "nom": "Arcade Machine",
+      "dossier": "sketchfab-arcade-machine-444b48",
+      "licence": "CC BY",
+      "auteur": "Nikita Borovkov",
+      "page": "https://sketchfab.com/3d-models/none-444b485039474d818aa661ca13ff4dff"
+    },
+    {
+      "nom": "arcade machine",
+      "dossier": "sketchfab-arcade-machine-a914bf",
+      "licence": "CC BY",
+      "auteur": "Logotyp",
+      "page": "https://sketchfab.com/3d-models/none-a914bf3651e3496ea708dc0782eca212"
+    },
+    {
+      "nom": "Final Fight Arcade",
+      "dossier": "sketchfab-final-fight-arcade-c4e409",
+      "licence": "CC BY",
+      "auteur": "brysew",
+      "page": "https://sketchfab.com/3d-models/none-c4e40934bb764f93b1d0ed42a0579fa2"
+    },
+    {
+      "nom": "Arcade Machine",
+      "dossier": "sketchfab-arcade-machine-e9f530",
+      "licence": "CC BY",
+      "auteur": "Bruno Macena",
+      "page": "https://sketchfab.com/3d-models/none-e9f530f79c674880ad48ff23b5cf5ed1"
+    }
+  ]
+}
