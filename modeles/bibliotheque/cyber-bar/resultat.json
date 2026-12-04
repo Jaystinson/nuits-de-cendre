@@ -1,0 +1,86 @@
+{
+  "recherche": "cyberpunk bar interior",
+  "notes": [
+    "Poly Haven : 8 modèle(s).",
+    "Sketchfab : 3 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Barrel_01",
+      "dossier": "polyhaven-barrel-01",
+      "licence": "CC0",
+      "auteur": "Jorge Camacho",
+      "page": "https://polyhaven.com/a/Barrel_01"
+    },
+    {
+      "nom": "Dead Tree Trunk 02",
+      "dossier": "polyhaven-dead-tree-trunk-02",
+      "licence": "CC0",
+      "auteur": "Jenelle van Heerden, Rico Cilliers",
+      "page": "https://polyhaven.com/a/dead_tree_trunk_02"
+    },
+    {
+      "nom": "Ottoman 01",
+      "dossier": "polyhaven-ottoman-01",
+      "licence": "CC0",
+      "auteur": "Caspian Fortune",
+      "page": "https://polyhaven.com/a/Ottoman_01"
+    },
+    {
+      "nom": "Cannon 01",
+      "dossier": "polyhaven-cannon-01",
+      "licence": "CC0",
+      "auteur": "Yann Kervran, James Ray Cock",
+      "page": "https://polyhaven.com/a/cannon_01"
+    },
+    {
+      "nom": "Modern Ceiling Lamp 01",
+      "dossier": "polyhaven-modern-ceiling-lamp-01",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/modern_ceiling_lamp_01"
+    },
+    {
+      "nom": "Modular Chainlink Fence",
+      "dossier": "polyhaven-modular-chainlink-fence",
+      "licence": "CC0",
+      "auteur": "James Ray Cock, Amal Kumar",
+      "page": "https://polyhaven.com/a/modular_chainlink_fence"
+    },
+    {
+      "nom": "Barrel 02",
+      "dossier": "polyhaven-barrel-02",
+      "licence": "CC0",
+      "auteur": "Jorge Camacho",
+      "page": "https://polyhaven.com/a/Barrel_02"
+    },
+    {
+      "nom": "Wine Barrel 01",
+      "dossier": "polyhaven-wine-barrel-01",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/wine_barrel_01"
+    },
+    {
+      "nom": "sci_fi_bar_cupboard",
+      "dossier": "sketchfab-sci-fi-bar-cupboard-f4ec42",
+      "licence": "CC BY",
+      "auteur": "AlexVitaen",
+      "page": "https://sketchfab.com/3d-models/none-f4ec429111584ccbb311eb4ac3ae7344"
+    },
+    {
+      "nom": "sci_fi_bar_counter",
+      "dossier": "sketchfab-sci-fi-bar-counter-5eb9f7",
+      "licence": "CC BY",
+      "auteur": "AlexVitaen",
+      "page": "https://sketchfab.com/3d-models/none-5eb9f73a4b194e5ebebabe44f643ed6d"
+    },
+    {
+      "nom": "Bean Bag",
+      "dossier": "sketchfab-bean-bag-ed427c",
+      "licence": "CC BY",
+      "auteur": "fake3dmaster",
+      "page": "https://sketchfab.com/3d-models/none-ed427c125100446f936513640ee2f9b2"
+    }
+  ]
+}
