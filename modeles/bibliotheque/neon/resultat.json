@@ -1,0 +1,65 @@
+{
+  "recherche": "neon",
+  "notes": [
+    "Poly Haven : 0 modèle(s).",
+    "Sketchfab : 8 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Sci-Fi Energy Rifle",
+      "dossier": "sketchfab-sci-fi-energy-rifle-df620a",
+      "licence": "CC0",
+      "auteur": "Stuffin3D.com",
+      "page": "https://sketchfab.com/3d-models/none-df620a09588943ad901c83fcc29e79f5"
+    },
+    {
+      "nom": "Futuristic Sneaker",
+      "dossier": "sketchfab-futuristic-sneaker-5674b8",
+      "licence": "CC0",
+      "auteur": "Stuffin3D.com",
+      "page": "https://sketchfab.com/3d-models/none-5674b812818b4cad942f681a4073e2ce"
+    },
+    {
+      "nom": "Spiral Sci-Fi Pipe",
+      "dossier": "sketchfab-spiral-sci-fi-pipe-1f7243",
+      "licence": "CC0",
+      "auteur": "Stuffin3D.com",
+      "page": "https://sketchfab.com/3d-models/none-1f7243125d164783819f1a2aff8391ca"
+    },
+    {
+      "nom": "Triangular Sci-Fi Pylon",
+      "dossier": "sketchfab-triangular-sci-fi-pylon-9901ad",
+      "licence": "CC0",
+      "auteur": "Stuffin3D.com",
+      "page": "https://sketchfab.com/3d-models/none-9901adc62c444ffea95e0e6a9d3e6be8"
+    },
+    {
+      "nom": "Sci-Fi Surveillance Drone",
+      "dossier": "sketchfab-sci-fi-surveillance-drone-2c9f3c",
+      "licence": "CC0",
+      "auteur": "Stuffin3D.com",
+      "page": "https://sketchfab.com/3d-models/none-2c9f3cc5ffb5458796fc146585f465f6"
+    },
+    {
+      "nom": "Industrial Sci-Fi Corridor",
+      "dossier": "sketchfab-industrial-sci-fi-corridor-565b67",
+      "licence": "CC0",
+      "auteur": "Stuffin3D.com",
+      "page": "https://sketchfab.com/3d-models/none-565b675aaae843df9cab4fa4d763f463"
+    },
+    {
+      "nom": "Neonate HSU",
+      "dossier": "sketchfab-neonate-hsu-965669",
+      "licence": "CC0",
+      "auteur": "Treehero",
+      "page": "https://sketchfab.com/3d-models/none-965669414ad94f4ca6f76d4bd4dc2f27"
+    },
+    {
+      "nom": "Neon sign",
+      "dossier": "sketchfab-neon-sign-d5dbc6",
+      "licence": "CC BY",
+      "auteur": "Osho",
+      "page": "https://sketchfab.com/3d-models/none-d5dbc640cf124336894a060584bed249"
+    }
+  ]
+}
