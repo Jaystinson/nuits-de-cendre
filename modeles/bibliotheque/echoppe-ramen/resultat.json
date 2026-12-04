@@ -1,0 +1,93 @@
+{
+  "recherche": "ramen shop",
+  "notes": [
+    "Poly Haven : 6 modèle(s).",
+    "Sketchfab : 6 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Covered Car",
+      "dossier": "polyhaven-covered-car",
+      "licence": "CC0",
+      "auteur": "MP",
+      "page": "https://polyhaven.com/a/covered_car"
+    },
+    {
+      "nom": "Modular Airduct Rectangular 01",
+      "dossier": "polyhaven-modular-airduct-rectangular-01",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/modular_airduct_rectangular_01"
+    },
+    {
+      "nom": "Barber Shop Chair 01",
+      "dossier": "polyhaven-barbershopchair-01",
+      "licence": "CC0",
+      "auteur": "Fernando Quinn",
+      "page": "https://polyhaven.com/a/BarberShopChair_01"
+    },
+    {
+      "nom": "Metal Tool Chest",
+      "dossier": "polyhaven-metal-tool-chest",
+      "licence": "CC0",
+      "auteur": "Yann Kervran, John Hutcheson",
+      "page": "https://polyhaven.com/a/metal_tool_chest"
+    },
+    {
+      "nom": "Wooden Hammer 01",
+      "dossier": "polyhaven-wooden-hammer-01",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/wooden_hammer_01"
+    },
+    {
+      "nom": "Wooden Stool 01",
+      "dossier": "polyhaven-wooden-stool-01",
+      "licence": "CC0",
+      "auteur": "Kuutti Siitonen",
+      "page": "https://polyhaven.com/a/wooden_stool_01"
+    },
+    {
+      "nom": "Ramen Shop",
+      "dossier": "sketchfab-ramen-shop-c5ff89",
+      "licence": "CC BY",
+      "auteur": "hui.an.michelle.li",
+      "page": "https://sketchfab.com/3d-models/none-c5ff897208c843378dc04a3406f88bd7"
+    },
+    {
+      "nom": "Ramen Shop - 3D Environment",
+      "dossier": "sketchfab-ramen-shop-3d-environment-4a3204",
+      "licence": "CC BY",
+      "auteur": "Ryan.Goward",
+      "page": "https://sketchfab.com/3d-models/none-4a320453cd9344e7b02dccaf81a1ee1d"
+    },
+    {
+      "nom": "Ramen Shop",
+      "dossier": "sketchfab-ramen-shop-3b25ca",
+      "licence": "CC BY",
+      "auteur": "Claudio.Pereira",
+      "page": "https://sketchfab.com/3d-models/none-3b25ca2501dc4b22bddf8df83f8c4272"
+    },
+    {
+      "nom": "Low Poly Ramen Shop",
+      "dossier": "sketchfab-low-poly-ramen-shop-ca9b80",
+      "licence": "CC BY",
+      "auteur": "Myra",
+      "page": "https://sketchfab.com/3d-models/none-ca9b80d1b50a42baaba414af1963d6fe"
+    },
+    {
+      "nom": "Ichiraku Ramen - Naruto",
+      "dossier": "sketchfab-ichiraku-ramen-naruto-8a5953",
+      "licence": "CC BY",
+      "auteur": "benjaminshaw",
+      "page": "https://sketchfab.com/3d-models/none-8a5953bdd4b64b089ef0e08ad15ce368"
+    },
+    {
+      "nom": "Japanese Shop 3",
+      "dossier": "sketchfab-japanese-shop-3-b8c986",
+      "licence": "CC BY",
+      "auteur": "Christian Camelo",
+      "page": "https://sketchfab.com/3d-models/none-b8c9864f973a491fbfdc6dc0c96ed58e"
+    }
+  ]
+}
