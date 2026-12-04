@@ -1,0 +1,93 @@
+{
+  "recherche": "cyberpunk alley",
+  "notes": [
+    "Poly Haven : 6 modèle(s).",
+    "Sketchfab : 6 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Street Rat",
+      "dossier": "polyhaven-street-rat",
+      "licence": "CC0",
+      "auteur": "Sean Buckley",
+      "page": "https://polyhaven.com/a/street_rat"
+    },
+    {
+      "nom": "Covered Car",
+      "dossier": "polyhaven-covered-car",
+      "licence": "CC0",
+      "auteur": "MP",
+      "page": "https://polyhaven.com/a/covered_car"
+    },
+    {
+      "nom": "Street Lamp 01",
+      "dossier": "polyhaven-street-lamp-01",
+      "licence": "CC0",
+      "auteur": "Josh Dean",
+      "page": "https://polyhaven.com/a/street_lamp_01"
+    },
+    {
+      "nom": "Boombox",
+      "dossier": "polyhaven-boombox",
+      "licence": "CC0",
+      "auteur": "Thomas Paul Mouilleron",
+      "page": "https://polyhaven.com/a/boombox"
+    },
+    {
+      "nom": "Utility Box 02",
+      "dossier": "polyhaven-utility-box-02",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/utility_box_02"
+    },
+    {
+      "nom": "Security Camera 01",
+      "dossier": "polyhaven-security-camera-01",
+      "licence": "CC0",
+      "auteur": "Alexander Otterbeck, Yann Kervran",
+      "page": "https://polyhaven.com/a/security_camera_01"
+    },
+    {
+      "nom": "Alley",
+      "dossier": "sketchfab-alley-2a1f3a",
+      "licence": "CC BY",
+      "auteur": "tl0615",
+      "page": "https://sketchfab.com/3d-models/none-2a1f3ab8aec249b5b7505b0f735b8cb8"
+    },
+    {
+      "nom": "Old Alley",
+      "dossier": "sketchfab-old-alley-bb6c5d",
+      "licence": "CC BY",
+      "auteur": "Rufoncio",
+      "page": "https://sketchfab.com/3d-models/none-bb6c5d4dfcee4123b48ee9f537718b19"
+    },
+    {
+      "nom": "Alley Shop",
+      "dossier": "sketchfab-alley-shop-d78ed5",
+      "licence": "CC BY",
+      "auteur": "Ted Mebratu",
+      "page": "https://sketchfab.com/3d-models/none-d78ed5e713534fada31d4aaa45e6a394"
+    },
+    {
+      "nom": "Sci-fi Car Lift (Cyberpunk Style)",
+      "dossier": "sketchfab-sci-fi-car-lift-cyberpunk-style-cb8835",
+      "licence": "CC BY",
+      "auteur": "Allay Design",
+      "page": "https://sketchfab.com/3d-models/none-cb8835765c4b4c37bdb3d34f19b3fa5b"
+    },
+    {
+      "nom": "scifi street alley",
+      "dossier": "sketchfab-scifi-street-alley-e2e623",
+      "licence": "CC BY",
+      "auteur": "Coconut",
+      "page": "https://sketchfab.com/3d-models/none-e2e623c0a9e648b2bdc8137e0f919c48"
+    },
+    {
+      "nom": "Hong Kong buildings Alley-2k+ followers:)",
+      "dossier": "sketchfab-hong-kong-buildings-alley-2k-followers-8192b1",
+      "licence": "CC BY",
+      "auteur": "Pasha",
+      "page": "https://sketchfab.com/3d-models/none-8192b1cd4a8144c88163c43a3a6abb3f"
+    }
+  ]
+}
