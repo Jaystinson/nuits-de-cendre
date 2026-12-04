@@ -1,0 +1,93 @@
+{
+  "recherche": "nightclub interior",
+  "notes": [
+    "Poly Haven : 6 modèle(s).",
+    "Sketchfab : 6 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Ottoman 01",
+      "dossier": "polyhaven-ottoman-01",
+      "licence": "CC0",
+      "auteur": "Caspian Fortune",
+      "page": "https://polyhaven.com/a/Ottoman_01"
+    },
+    {
+      "nom": "Modern Ceiling Lamp 01",
+      "dossier": "polyhaven-modern-ceiling-lamp-01",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/modern_ceiling_lamp_01"
+    },
+    {
+      "nom": "Mid Century Lounge Chair",
+      "dossier": "polyhaven-mid-century-lounge-chair",
+      "licence": "CC0",
+      "auteur": "Kuutti Siitonen",
+      "page": "https://polyhaven.com/a/mid_century_lounge_chair"
+    },
+    {
+      "nom": "Side Table 01",
+      "dossier": "polyhaven-side-table-01",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/side_table_01"
+    },
+    {
+      "nom": "Ceiling Fan",
+      "dossier": "polyhaven-ceiling-fan",
+      "licence": "CC0",
+      "auteur": "Ulan Cabanilla",
+      "page": "https://polyhaven.com/a/ceiling_fan"
+    },
+    {
+      "nom": "Wall Clock",
+      "dossier": "polyhaven-wall-clock",
+      "licence": "CC0",
+      "auteur": "PierreB3D",
+      "page": "https://polyhaven.com/a/wall_clock"
+    },
+    {
+      "nom": "Glamour Bright Sofa for Nightclub",
+      "dossier": "sketchfab-glamour-bright-sofa-for-nightclub-e1638d",
+      "licence": "CC BY",
+      "auteur": "WwWuengy",
+      "page": "https://sketchfab.com/3d-models/none-e1638d327c934dcb9a97d5b7ae99ec31"
+    },
+    {
+      "nom": "SPEAKER",
+      "dossier": "sketchfab-speaker-02265b",
+      "licence": "CC BY",
+      "auteur": "Kissadere",
+      "page": "https://sketchfab.com/3d-models/none-02265bd732024718bf00f32406d85b94"
+    },
+    {
+      "nom": "Night Club From Grand Criminal Online",
+      "dossier": "sketchfab-night-club-from-grand-criminal-online-9da32a",
+      "licence": "CC BY",
+      "auteur": "leaker3d",
+      "page": "https://sketchfab.com/3d-models/none-9da32a1047294613999db30b8394b548"
+    },
+    {
+      "nom": "Pretty simple discoball",
+      "dossier": "sketchfab-pretty-simple-discoball-6b1921",
+      "licence": "CC BY",
+      "auteur": "pan.stasian",
+      "page": "https://sketchfab.com/3d-models/none-6b1921865be14de982f9483040acaa2d"
+    },
+    {
+      "nom": "Bar Counter - 8192px²",
+      "dossier": "sketchfab-bar-counter-8192px-f36463",
+      "licence": "CC BY",
+      "auteur": "Mark Peters",
+      "page": "https://sketchfab.com/3d-models/none-f3646304fee941c19a6086d033ecd9d2"
+    },
+    {
+      "nom": "Speaker with Equalizer",
+      "dossier": "sketchfab-speaker-with-equalizer-d9dd3d",
+      "licence": "CC BY",
+      "auteur": "s7ntech",
+      "page": "https://sketchfab.com/3d-models/none-d9dd3d4213a8448b9999b3a57358e6d1"
+    }
+  ]
+}
