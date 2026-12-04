@@ -1,0 +1,30 @@
+{
+  "recherche": "lantern",
+  "notes": [
+    "Sketchfab non utilisé : secret SKETCHFAB_TOKEN absent.",
+    "Poly Haven : 3 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Lantern 01",
+      "dossier": "polyhaven-lantern-01",
+      "licence": "CC0",
+      "auteur": "Rajil Jose Macatangay",
+      "page": "https://polyhaven.com/a/Lantern_01"
+    },
+    {
+      "nom": "Wooden Lantern 01",
+      "dossier": "polyhaven-wooden-lantern-01",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/wooden_lantern_01"
+    },
+    {
+      "nom": "Brass Diya Lantern",
+      "dossier": "polyhaven-brass-diya-lantern",
+      "licence": "CC0",
+      "auteur": "Bhargav Kubal",
+      "page": "https://polyhaven.com/a/brass_diya_lantern"
+    }
+  ]
+}
