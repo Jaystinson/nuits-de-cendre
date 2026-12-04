@@ -1,0 +1,72 @@
+{
+  "recherche": "liquor bottles",
+  "notes": [
+    "Poly Haven : 3 modèle(s).",
+    "Sketchfab : 6 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Wine Bottles 01",
+      "dossier": "polyhaven-wine-bottles-01",
+      "licence": "CC0",
+      "auteur": "Rico Cilliers, Jurita Burger",
+      "page": "https://polyhaven.com/a/wine_bottles_01"
+    },
+    {
+      "nom": "Spray Paint Bottles 02",
+      "dossier": "polyhaven-spray-paint-bottles-02",
+      "licence": "CC0",
+      "auteur": "Riley Queen",
+      "page": "https://polyhaven.com/a/spray_paint_bottles_02"
+    },
+    {
+      "nom": "Spray Paint Bottles",
+      "dossier": "polyhaven-spray-paint-bottles",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/spray_paint_bottles"
+    },
+    {
+      "nom": "Liquor bottles",
+      "dossier": "sketchfab-liquor-bottles-b20887",
+      "licence": "CC BY",
+      "auteur": "1calm2",
+      "page": "https://sketchfab.com/3d-models/none-b2088759f5ad4e91b06cf978e38a789f"
+    },
+    {
+      "nom": "The Drome Bar v3.1",
+      "dossier": "sketchfab-the-drome-bar-v3-1-1cd58b",
+      "licence": "CC BY",
+      "auteur": "tl0615",
+      "page": "https://sketchfab.com/3d-models/none-1cd58b70d6da4529a3da0ec63e25e0d2"
+    },
+    {
+      "nom": "Hiram Walker Whiskey Bottle",
+      "dossier": "sketchfab-hiram-walker-whiskey-bottle-c9d8cf",
+      "licence": "CC BY",
+      "auteur": "MSU Campus Archaeology Program",
+      "page": "https://sketchfab.com/3d-models/none-c9d8cf5730aa44d2b4b9d94540073a77"
+    },
+    {
+      "nom": "Absolut Vodka 1L Bottle",
+      "dossier": "sketchfab-absolut-vodka-1l-bottle-e11913",
+      "licence": "CC BY",
+      "auteur": "Saandy",
+      "page": "https://sketchfab.com/3d-models/none-e11913a2fcdb41d5badfa841d6448c90"
+    },
+    {
+      "nom": "Antique liquor bottle",
+      "dossier": "sketchfab-antique-liquor-bottle-1c1e91",
+      "licence": "CC BY",
+      "auteur": "the3dCartel",
+      "page": "https://sketchfab.com/3d-models/none-1c1e9140bf814184a52693c1261a85f2"
+    },
+    {
+      "nom": "Liquor Bottle prop",
+      "dossier": "sketchfab-liquor-bottle-prop-c7c061",
+      "licence": "CC BY",
+      "auteur": "Thomas Walker",
+      "page": "https://sketchfab.com/3d-models/none-c7c0614d607c4322a66c6067c205edea"
+    }
+  ]
+}
