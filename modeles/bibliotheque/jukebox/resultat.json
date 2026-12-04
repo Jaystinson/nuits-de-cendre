@@ -1,0 +1,37 @@
+{
+  "recherche": "jukebox",
+  "notes": [
+    "Poly Haven : 0 modèle(s).",
+    "Sketchfab : 4 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Jukebox",
+      "dossier": "sketchfab-jukebox-f93f60",
+      "licence": "CC BY",
+      "auteur": "SamTheCaribbean",
+      "page": "https://sketchfab.com/3d-models/none-f93f606c43f8454fa428b6c365ac789b"
+    },
+    {
+      "nom": "Jukebox",
+      "dossier": "sketchfab-jukebox-127cd1",
+      "licence": "CC BY",
+      "auteur": "ARIA",
+      "page": "https://sketchfab.com/3d-models/none-127cd1a00ca143af9db9cf4e58ddd956"
+    },
+    {
+      "nom": "Jukebox",
+      "dossier": "sketchfab-jukebox-188e71",
+      "licence": "CC BY",
+      "auteur": "Rescue3D Assets",
+      "page": "https://sketchfab.com/3d-models/none-188e71ce378f4b6786054d9f74dd3a25"
+    },
+    {
+      "nom": "Vintage Jukebox",
+      "dossier": "sketchfab-vintage-jukebox-0b63ac",
+      "licence": "CC BY",
+      "auteur": "Jake.Hatt",
+      "page": "https://sketchfab.com/3d-models/none-0b63ac24986842b78b5cd117acfb7b35"
+    }
+  ]
+}
