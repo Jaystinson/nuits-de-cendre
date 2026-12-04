@@ -1,0 +1,93 @@
+{
+  "recherche": "sofa",
+  "notes": [
+    "Poly Haven : 6 modèle(s).",
+    "Sketchfab : 6 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Sofa 02",
+      "dossier": "polyhaven-sofa-02",
+      "licence": "CC0",
+      "auteur": "Kirill Sannikov",
+      "page": "https://polyhaven.com/a/sofa_02"
+    },
+    {
+      "nom": "Sofa 03",
+      "dossier": "polyhaven-sofa-03",
+      "licence": "CC0",
+      "auteur": "Fran Calvente",
+      "page": "https://polyhaven.com/a/sofa_03"
+    },
+    {
+      "nom": "Sofa 01",
+      "dossier": "polyhaven-sofa-01",
+      "licence": "CC0",
+      "auteur": "Kirill Sannikov",
+      "page": "https://polyhaven.com/a/Sofa_01"
+    },
+    {
+      "nom": "Vintage Day Bed",
+      "dossier": "polyhaven-vintage-day-bed",
+      "licence": "CC0",
+      "auteur": "Aron Łyczek",
+      "page": "https://polyhaven.com/a/vintage_day_bed"
+    },
+    {
+      "nom": "Chinese Sofa",
+      "dossier": "polyhaven-chinese-sofa",
+      "licence": "CC0",
+      "auteur": "Kirill Sannikov",
+      "page": "https://polyhaven.com/a/chinese_sofa"
+    },
+    {
+      "nom": "Painted Wooden Sofa",
+      "dossier": "polyhaven-painted-wooden-sofa",
+      "licence": "CC0",
+      "auteur": "Kirill Sannikov",
+      "page": "https://polyhaven.com/a/painted_wooden_sofa"
+    },
+    {
+      "nom": "Scandinavian Corner Sofa",
+      "dossier": "sketchfab-scandinavian-corner-sofa-e10681",
+      "licence": "CC0",
+      "auteur": "Stuffin3D.com",
+      "page": "https://sketchfab.com/3d-models/none-e106818c22574e16aebbd7d2ce4d2599"
+    },
+    {
+      "nom": "Cedar Log Sofa End Table",
+      "dossier": "sketchfab-cedar-log-sofa-end-table-470ebe",
+      "licence": "CC0",
+      "auteur": "Stuffin3D.com",
+      "page": "https://sketchfab.com/3d-models/none-470ebec5c07d4aabbbe164cdb2f8878f"
+    },
+    {
+      "nom": "Wooden Chair - Free Low Poly",
+      "dossier": "sketchfab-wooden-chair-free-low-poly-ee8500",
+      "licence": "CC0",
+      "auteur": "Kado Assets",
+      "page": "https://sketchfab.com/3d-models/none-ee85009cade248738a74340467aa74dd"
+    },
+    {
+      "nom": "Wooden Sofa",
+      "dossier": "sketchfab-wooden-sofa-62dbd2",
+      "licence": "CC BY",
+      "auteur": "Watndit",
+      "page": "https://sketchfab.com/3d-models/none-62dbd2a0afb44b21ab43dcc936eb1d65"
+    },
+    {
+      "nom": "TinyLivingPack",
+      "dossier": "sketchfab-tinylivingpack-e19284",
+      "licence": "CC BY",
+      "auteur": "Vlad",
+      "page": "https://sketchfab.com/3d-models/none-e192841259554d1cabb08c7a8180be9f"
+    },
+    {
+      "nom": "Sofa",
+      "dossier": "sketchfab-sofa-03550a",
+      "licence": "CC BY",
+      "auteur": "katjagricishina",
+      "page": "https://sketchfab.com/3d-models/none-03550a3529c24611a12aa158747374e0"
+    }
+  ]
+}
