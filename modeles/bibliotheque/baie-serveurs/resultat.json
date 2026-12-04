@@ -1,0 +1,65 @@
+{
+  "recherche": "server rack",
+  "notes": [
+    "Poly Haven : 4 modèle(s).",
+    "Sketchfab : 4 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Classic Laptop",
+      "dossier": "polyhaven-classic-laptop",
+      "licence": "CC0",
+      "auteur": "Arrangemonk",
+      "page": "https://polyhaven.com/a/classic_laptop"
+    },
+    {
+      "nom": "Worn Metal Rack",
+      "dossier": "polyhaven-worn-metal-rack",
+      "licence": "CC0",
+      "auteur": "Luca B",
+      "page": "https://polyhaven.com/a/worn_metal_rack"
+    },
+    {
+      "nom": "Lifebuoy",
+      "dossier": "polyhaven-lifebuoy",
+      "licence": "CC0",
+      "auteur": "Hank Kaamura",
+      "page": "https://polyhaven.com/a/lifebuoy"
+    },
+    {
+      "nom": "Life Jacket",
+      "dossier": "polyhaven-life-jacket",
+      "licence": "CC0",
+      "auteur": "PierreB3D",
+      "page": "https://polyhaven.com/a/life_jacket"
+    },
+    {
+      "nom": "Server V2 +console",
+      "dossier": "sketchfab-server-v2-console-f24594",
+      "licence": "CC BY",
+      "auteur": "FlevasGR",
+      "page": "https://sketchfab.com/3d-models/none-f24594ece9634cec9c1210c041838371"
+    },
+    {
+      "nom": "Server Rack",
+      "dossier": "sketchfab-server-rack-62f677",
+      "licence": "CC BY",
+      "auteur": "Spellkaze",
+      "page": "https://sketchfab.com/3d-models/none-62f6779cb7e448b19aaf58544c3c7218"
+    },
+    {
+      "nom": "Server rack",
+      "dossier": "sketchfab-server-rack-532062",
+      "licence": "CC BY",
+      "auteur": "Osho",
+      "page": "https://sketchfab.com/3d-models/none-5320622f6c0741b7aed399bfa2965dc4"
+    },
+    {
+      "nom": "Server Rack and Console v3",
+      "dossier": "sketchfab-server-rack-and-console-v3-24ebe6",
+      "licence": "CC BY",
+      "auteur": "Ridellco",
+      "page": "https://sketchfab.com/3d-models/none-24ebe6f197c44e0a93f4010045c4a997"
+    }
+  ]
+}
