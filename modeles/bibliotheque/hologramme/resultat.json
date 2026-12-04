@@ -1,0 +1,44 @@
+{
+  "recherche": "hologram",
+  "notes": [
+    "Poly Haven : 0 modèle(s).",
+    "Sketchfab : 5 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Hologram Console",
+      "dossier": "sketchfab-hologram-console-bfbbb4",
+      "licence": "CC BY",
+      "auteur": "TooManyDemons",
+      "page": "https://sketchfab.com/3d-models/none-bfbbb481e98e4be38774b1d0204c192c"
+    },
+    {
+      "nom": "Robot Playground",
+      "dossier": "sketchfab-robot-playground-59fc99",
+      "licence": "CC BY",
+      "auteur": "Hadrien59",
+      "page": "https://sketchfab.com/3d-models/none-59fc99d8dcb146f3a6c16dbbcc4680da"
+    },
+    {
+      "nom": "Hologram",
+      "dossier": "sketchfab-hologram-9860e2",
+      "licence": "CC BY",
+      "auteur": "KangaroOz 3D",
+      "page": "https://sketchfab.com/3d-models/none-9860e2270f1245698995adce759c187f"
+    },
+    {
+      "nom": "Fish Hologram",
+      "dossier": "sketchfab-fish-hologram-adc420",
+      "licence": "CC BY",
+      "auteur": "Pat Sipes",
+      "page": "https://sketchfab.com/3d-models/none-adc420289ced44b79cf3142e071d680a"
+    },
+    {
+      "nom": "Earth hologram",
+      "dossier": "sketchfab-earth-hologram-870722",
+      "licence": "CC BY",
+      "auteur": "Meee",
+      "page": "https://sketchfab.com/3d-models/none-87072288fb234226b9a3f02ae674a310"
+    }
+  ]
+}
