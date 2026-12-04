@@ -1,0 +1,121 @@
+{
+  "recherche": "cyberpunk room interior",
+  "notes": [
+    "Poly Haven : 8 modèle(s).",
+    "Sketchfab : 8 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Ottoman 01",
+      "dossier": "polyhaven-ottoman-01",
+      "licence": "CC0",
+      "auteur": "Caspian Fortune",
+      "page": "https://polyhaven.com/a/Ottoman_01"
+    },
+    {
+      "nom": "Mid Century Lounge Chair",
+      "dossier": "polyhaven-mid-century-lounge-chair",
+      "licence": "CC0",
+      "auteur": "Kuutti Siitonen",
+      "page": "https://polyhaven.com/a/mid_century_lounge_chair"
+    },
+    {
+      "nom": "Side Table 01",
+      "dossier": "polyhaven-side-table-01",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/side_table_01"
+    },
+    {
+      "nom": "Rubber Duck Toy",
+      "dossier": "polyhaven-rubber-duck-toy",
+      "licence": "CC0",
+      "auteur": "Plat251",
+      "page": "https://polyhaven.com/a/rubber_duck_toy"
+    },
+    {
+      "nom": "Modern Ceiling Lamp 01",
+      "dossier": "polyhaven-modern-ceiling-lamp-01",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/modern_ceiling_lamp_01"
+    },
+    {
+      "nom": "Modern Wooden Cabinet",
+      "dossier": "polyhaven-modern-wooden-cabinet",
+      "licence": "CC0",
+      "auteur": "Patrik Pangerl",
+      "page": "https://polyhaven.com/a/modern_wooden_cabinet"
+    },
+    {
+      "nom": "School Desk 01",
+      "dossier": "polyhaven-schooldesk-01",
+      "licence": "CC0",
+      "auteur": "Ethan Place",
+      "page": "https://polyhaven.com/a/SchoolDesk_01"
+    },
+    {
+      "nom": "Ceiling Fan",
+      "dossier": "polyhaven-ceiling-fan",
+      "licence": "CC0",
+      "auteur": "Ulan Cabanilla",
+      "page": "https://polyhaven.com/a/ceiling_fan"
+    },
+    {
+      "nom": "Cyberpire room",
+      "dossier": "sketchfab-cyberpire-room-938e8d",
+      "licence": "CC BY",
+      "auteur": "rogrund",
+      "page": "https://sketchfab.com/3d-models/none-938e8d83af834ca197201db349e60e6d"
+    },
+    {
+      "nom": "Modern apartment interior",
+      "dossier": "sketchfab-modern-apartment-interior-400c90",
+      "licence": "CC BY",
+      "auteur": "Katydid",
+      "page": "https://sketchfab.com/3d-models/none-400c9069181a4342a7142433dfa3466e"
+    },
+    {
+      "nom": "living room interior",
+      "dossier": "sketchfab-living-room-interior-019eeb",
+      "licence": "CC BY",
+      "auteur": "local.yany",
+      "page": "https://sketchfab.com/3d-models/none-019eebc56b1843a894582f1ea9fbbcb0"
+    },
+    {
+      "nom": "Sci Fi Room",
+      "dossier": "sketchfab-sci-fi-room-bb58f5",
+      "licence": "CC BY",
+      "auteur": "Dedrick Koh",
+      "page": "https://sketchfab.com/3d-models/none-bb58f5e45c344990b805eec22f37dcb3"
+    },
+    {
+      "nom": "VR Room [Light Baked]",
+      "dossier": "sketchfab-vr-room-light-baked-4e4659",
+      "licence": "CC BY",
+      "auteur": "abhayexe",
+      "page": "https://sketchfab.com/3d-models/none-4e4659da1542490dbfa3b3ca0d6bfd05"
+    },
+    {
+      "nom": "Room baked",
+      "dossier": "sketchfab-room-baked-785aa3",
+      "licence": "CC BY",
+      "auteur": "Katydid",
+      "page": "https://sketchfab.com/3d-models/none-785aa30e85e24e2bb44c3396e734c410"
+    },
+    {
+      "nom": "Red room",
+      "dossier": "sketchfab-red-room-a27a3e",
+      "licence": "CC BY",
+      "auteur": "Katydid",
+      "page": "https://sketchfab.com/3d-models/none-a27a3e38ab804bc6a853c2b866132b8a"
+    },
+    {
+      "nom": "Cyberpunk Sofa Set",
+      "dossier": "sketchfab-cyberpunk-sofa-set-ed7c18",
+      "licence": "CC BY",
+      "auteur": "fake3dmaster",
+      "page": "https://sketchfab.com/3d-models/none-ed7c18df0b93402d8dedb4bbb13212ad"
+    }
+  ]
+}
