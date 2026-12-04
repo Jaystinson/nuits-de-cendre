@@ -1,0 +1,114 @@
+{
+  "recherche": "neon sign",
+  "notes": [
+    "Poly Haven : 7 modèle(s).",
+    "Sketchfab : 8 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Ottoman 01",
+      "dossier": "polyhaven-ottoman-01",
+      "licence": "CC0",
+      "auteur": "Caspian Fortune",
+      "page": "https://polyhaven.com/a/Ottoman_01"
+    },
+    {
+      "nom": "Wet Floor Sign 01",
+      "dossier": "polyhaven-wetfloorsign-01",
+      "licence": "CC0",
+      "auteur": "Fran Calvente",
+      "page": "https://polyhaven.com/a/WetFloorSign_01"
+    },
+    {
+      "nom": "Modern Ceiling Lamp 01",
+      "dossier": "polyhaven-modern-ceiling-lamp-01",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/modern_ceiling_lamp_01"
+    },
+    {
+      "nom": "Mid Century Lounge Chair",
+      "dossier": "polyhaven-mid-century-lounge-chair",
+      "licence": "CC0",
+      "auteur": "Kuutti Siitonen",
+      "page": "https://polyhaven.com/a/mid_century_lounge_chair"
+    },
+    {
+      "nom": "Modern Wooden Cabinet",
+      "dossier": "polyhaven-modern-wooden-cabinet",
+      "licence": "CC0",
+      "auteur": "Patrik Pangerl",
+      "page": "https://polyhaven.com/a/modern_wooden_cabinet"
+    },
+    {
+      "nom": "Standing Chalkboard 01",
+      "dossier": "polyhaven-standing-chalkboard-01",
+      "licence": "CC0",
+      "auteur": "ParzivalCG",
+      "page": "https://polyhaven.com/a/standing_chalkboard_01"
+    },
+    {
+      "nom": "Signal Flashlight",
+      "dossier": "polyhaven-signal-flashlight",
+      "licence": "CC0",
+      "auteur": "Jiří Ptáček",
+      "page": "https://polyhaven.com/a/signal_flashlight"
+    },
+    {
+      "nom": "Neon sign",
+      "dossier": "sketchfab-neon-sign-d5dbc6",
+      "licence": "CC BY",
+      "auteur": "Osho",
+      "page": "https://sketchfab.com/3d-models/none-d5dbc640cf124336894a060584bed249"
+    },
+    {
+      "nom": "Small neon sign.",
+      "dossier": "sketchfab-small-neon-sign-a7d5cf",
+      "licence": "CC BY",
+      "auteur": "Brendan Wood",
+      "page": "https://sketchfab.com/3d-models/none-a7d5cf3f5dab477da87a76cd259ccbf1"
+    },
+    {
+      "nom": "Evil Neon Sign",
+      "dossier": "sketchfab-evil-neon-sign-a3bec7",
+      "licence": "CC BY",
+      "auteur": "daysena",
+      "page": "https://sketchfab.com/3d-models/none-a3bec7e6c3c94c4dbd371e860e2f96af"
+    },
+    {
+      "nom": "Neon Sign",
+      "dossier": "sketchfab-neon-sign-d97be1",
+      "licence": "CC BY",
+      "auteur": "urbanmasque",
+      "page": "https://sketchfab.com/3d-models/none-d97be184a0c44efda93ea28421489191"
+    },
+    {
+      "nom": "Neon Sign - Coffee",
+      "dossier": "sketchfab-neon-sign-coffee-a25b1a",
+      "licence": "CC BY",
+      "auteur": "JustFaith",
+      "page": "https://sketchfab.com/3d-models/none-a25b1a4b6cc04c51b276e2f919e0dcca"
+    },
+    {
+      "nom": "Neon Open Sign",
+      "dossier": "sketchfab-neon-open-sign-2efad9",
+      "licence": "CC BY",
+      "auteur": "Logan S.",
+      "page": "https://sketchfab.com/3d-models/none-2efad97b50f34220b2df92fe99c8a2ad"
+    },
+    {
+      "nom": "Pocket Show neon sign",
+      "dossier": "sketchfab-pocket-show-neon-sign-4022b3",
+      "licence": "CC BY",
+      "auteur": "daysena",
+      "page": "https://sketchfab.com/3d-models/none-4022b34d860043b0b380f32851f042fe"
+    },
+    {
+      "nom": "Neon Serendipity Sign",
+      "dossier": "sketchfab-neon-serendipity-sign-4beff7",
+      "licence": "CC BY",
+      "auteur": "Halpho",
+      "page": "https://sketchfab.com/3d-models/none-4beff7ddbec44c598ff73206ab246eac"
+    }
+  ]
+}
