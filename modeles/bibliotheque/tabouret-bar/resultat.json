@@ -1,0 +1,79 @@
+{
+  "recherche": "bar stool",
+  "notes": [
+    "Poly Haven : 5 modèle(s).",
+    "Sketchfab : 5 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Bar Chair Round 01",
+      "dossier": "polyhaven-bar-chair-round-01",
+      "licence": "CC0",
+      "auteur": "Dairon Sanchez",
+      "page": "https://polyhaven.com/a/bar_chair_round_01"
+    },
+    {
+      "nom": "Metal Stool 01",
+      "dossier": "polyhaven-metal-stool-01",
+      "licence": "CC0",
+      "auteur": "Ulan Cabanilla",
+      "page": "https://polyhaven.com/a/metal_stool_01"
+    },
+    {
+      "nom": "Metal Stool 03",
+      "dossier": "polyhaven-metal-stool-03",
+      "licence": "CC0",
+      "auteur": "Flo Tasser",
+      "page": "https://polyhaven.com/a/metal_stool_03"
+    },
+    {
+      "nom": "Barrel_01",
+      "dossier": "polyhaven-barrel-01",
+      "licence": "CC0",
+      "auteur": "Jorge Camacho",
+      "page": "https://polyhaven.com/a/Barrel_01"
+    },
+    {
+      "nom": "Dead Tree Trunk 02",
+      "dossier": "polyhaven-dead-tree-trunk-02",
+      "licence": "CC0",
+      "auteur": "Jenelle van Heerden, Rico Cilliers",
+      "page": "https://polyhaven.com/a/dead_tree_trunk_02"
+    },
+    {
+      "nom": "Adjustable Bar Stool",
+      "dossier": "sketchfab-adjustable-bar-stool-25e2ea",
+      "licence": "CC0",
+      "auteur": "Stuffin3D.com",
+      "page": "https://sketchfab.com/3d-models/none-25e2eaf219bc4ddbab18a930b2d7b811"
+    },
+    {
+      "nom": "Bar Stool",
+      "dossier": "sketchfab-bar-stool-aaf556",
+      "licence": "CC BY",
+      "auteur": "Saandy",
+      "page": "https://sketchfab.com/3d-models/none-aaf556f40f634719bc80a331d2799e4f"
+    },
+    {
+      "nom": "Bar Stool",
+      "dossier": "sketchfab-bar-stool-518fe0",
+      "licence": "CC BY",
+      "auteur": "CommonSpence",
+      "page": "https://sketchfab.com/3d-models/none-518fe01989904bf48a4a04980bc578af"
+    },
+    {
+      "nom": "Bar stool",
+      "dossier": "sketchfab-bar-stool-98c7d9",
+      "licence": "CC BY",
+      "auteur": "Mr.N0b0dy",
+      "page": "https://sketchfab.com/3d-models/none-98c7d9cd829641f281e0177355fdc2c7"
+    },
+    {
+      "nom": "Bar stool",
+      "dossier": "sketchfab-bar-stool-e319d6",
+      "licence": "CC BY",
+      "auteur": "Zhmyhers",
+      "page": "https://sketchfab.com/3d-models/none-e319d61521a64d1c91d77552ce5f5047"
+    }
+  ]
+}
