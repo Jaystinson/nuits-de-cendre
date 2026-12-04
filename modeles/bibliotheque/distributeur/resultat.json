@@ -1,0 +1,72 @@
+{
+  "recherche": "cyberpunk vending machine",
+  "notes": [
+    "Poly Haven : 4 modèle(s).",
+    "Sketchfab : 5 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Lubricant Spray",
+      "dossier": "polyhaven-lubricant-spray",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/lubricant_spray"
+    },
+    {
+      "nom": "Ammo Box",
+      "dossier": "polyhaven-ammo-box",
+      "licence": "CC0",
+      "auteur": "DanKit",
+      "page": "https://polyhaven.com/a/ammo_box"
+    },
+    {
+      "nom": "Drill Press 01",
+      "dossier": "polyhaven-drill-press-01",
+      "licence": "CC0",
+      "auteur": "Viktor",
+      "page": "https://polyhaven.com/a/drill_press_01"
+    },
+    {
+      "nom": "Overhead Crane",
+      "dossier": "polyhaven-overhead-crane",
+      "licence": "CC0",
+      "auteur": "Timothy3D",
+      "page": "https://polyhaven.com/a/overhead_crane"
+    },
+    {
+      "nom": "retro cyberpunk vending machine",
+      "dossier": "sketchfab-retro-cyberpunk-vending-machine-f87c57",
+      "licence": "CC BY",
+      "auteur": "franklin clodfelter",
+      "page": "https://sketchfab.com/3d-models/none-f87c57bf1b0743f78966fb1e535940a7"
+    },
+    {
+      "nom": "Cyberpunk Vending Machine",
+      "dossier": "sketchfab-cyberpunk-vending-machine-349728",
+      "licence": "CC BY",
+      "auteur": "teahnaw",
+      "page": "https://sketchfab.com/3d-models/none-349728c47f7e4f28b8cad5d86a9a38c2"
+    },
+    {
+      "nom": "Vending Machine",
+      "dossier": "sketchfab-vending-machine-85faa6",
+      "licence": "CC BY",
+      "auteur": "A9908244",
+      "page": "https://sketchfab.com/3d-models/none-85faa612692e4ec48d6bd9d21484c239"
+    },
+    {
+      "nom": "Ramen Vending Machine",
+      "dossier": "sketchfab-ramen-vending-machine-3d3c8a",
+      "licence": "CC BY",
+      "auteur": "JustFaith",
+      "page": "https://sketchfab.com/3d-models/none-3d3c8affeaa44620b7a04fa4a987ff99"
+    },
+    {
+      "nom": "Cyberpunk vending machines (art by Kenze Wee)",
+      "dossier": "sketchfab-cyberpunk-vending-machines-art-by-kenze-wee-f015a0",
+      "licence": "CC BY",
+      "auteur": "MNSHKV",
+      "page": "https://sketchfab.com/3d-models/none-f015a033778d4e0a94c9f3bfbe30af93"
+    }
+  ]
+}
