@@ -1,0 +1,93 @@
+{
+  "recherche": "bed",
+  "notes": [
+    "Poly Haven : 6 modèle(s).",
+    "Sketchfab : 6 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Alarm Clock 01",
+      "dossier": "polyhaven-alarm-clock-01",
+      "licence": "CC0",
+      "auteur": "Yann Kervran, James Ray Cock",
+      "page": "https://polyhaven.com/a/alarm_clock_01"
+    },
+    {
+      "nom": "Gothic Bed 01",
+      "dossier": "polyhaven-gothicbed-01",
+      "licence": "CC0",
+      "auteur": "Kirill Sannikov",
+      "page": "https://polyhaven.com/a/GothicBed_01"
+    },
+    {
+      "nom": "Side Table 01",
+      "dossier": "polyhaven-side-table-01",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/side_table_01"
+    },
+    {
+      "nom": "Painted Wooden Nightstand",
+      "dossier": "polyhaven-painted-wooden-nightstand",
+      "licence": "CC0",
+      "auteur": "Kirill Sannikov",
+      "page": "https://polyhaven.com/a/painted_wooden_nightstand"
+    },
+    {
+      "nom": "Vintage Day Bed",
+      "dossier": "polyhaven-vintage-day-bed",
+      "licence": "CC0",
+      "auteur": "Aron Łyczek",
+      "page": "https://polyhaven.com/a/vintage_day_bed"
+    },
+    {
+      "nom": "Old Bed Frame",
+      "dossier": "polyhaven-old-bed-frame",
+      "licence": "CC0",
+      "auteur": "Luca B",
+      "page": "https://polyhaven.com/a/old_bed_frame"
+    },
+    {
+      "nom": "Kraków's bed",
+      "dossier": "sketchfab-krak-w-s-bed-d400b9",
+      "licence": "CC0",
+      "auteur": "Virtual Museums of Małopolska",
+      "page": "https://sketchfab.com/3d-models/none-d400b997c8554d43b91bf8bcd8048948"
+    },
+    {
+      "nom": "Crustaceans: Balanus sp. (PRI 71767)",
+      "dossier": "sketchfab-crustaceans-balanus-sp-pri-71767-feb8da",
+      "licence": "CC0",
+      "auteur": "Digital Atlas of Ancient Life",
+      "page": "https://sketchfab.com/3d-models/none-feb8da8331ac47f48eb4654a6aff7efe"
+    },
+    {
+      "nom": "Gastropod: Naticarius plicatella (PRI 70745)",
+      "dossier": "sketchfab-gastropod-naticarius-plicatella-pri-70745-dbcab7",
+      "licence": "CC0",
+      "auteur": "Digital Atlas of Ancient Life",
+      "page": "https://sketchfab.com/3d-models/none-dbcab7f7cfc74efdb5cc74087ecd8301"
+    },
+    {
+      "nom": "Turas Station 5.4 - DG080-003002",
+      "dossier": "sketchfab-turas-station-5-4-dg080-003002-f4899f",
+      "licence": "CC0",
+      "auteur": "Donegal3D DH_AGE",
+      "page": "https://sketchfab.com/3d-models/none-f4899f03fe614b329e090601bb576b56"
+    },
+    {
+      "nom": "Gastropod: Hystrivasum locklini (PRI 70721)",
+      "dossier": "sketchfab-gastropod-hystrivasum-locklini-pri-70721-9a6bab",
+      "licence": "CC0",
+      "auteur": "Digital Atlas of Ancient Life",
+      "page": "https://sketchfab.com/3d-models/none-9a6bab62db26425a8cf722bf6b95b413"
+    },
+    {
+      "nom": "Coral: Pseudodiploria strigosa (PRI 76868)",
+      "dossier": "sketchfab-coral-pseudodiploria-strigosa-pri-76868-aea81c",
+      "licence": "CC0",
+      "auteur": "Digital Atlas of Ancient Life",
+      "page": "https://sketchfab.com/3d-models/none-aea81ca68678406582c03d37100e4b86"
+    }
+  ]
+}
