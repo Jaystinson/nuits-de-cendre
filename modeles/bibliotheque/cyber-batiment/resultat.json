@@ -1,0 +1,121 @@
+{
+  "recherche": "cyberpunk building",
+  "notes": [
+    "Poly Haven : 8 modèle(s).",
+    "Sketchfab : 8 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Modular Fort 01",
+      "dossier": "polyhaven-modular-fort-01",
+      "licence": "CC0",
+      "auteur": "Rico Cilliers",
+      "page": "https://polyhaven.com/a/modular_fort_01"
+    },
+    {
+      "nom": "Modular Chainlink Fence",
+      "dossier": "polyhaven-modular-chainlink-fence",
+      "licence": "CC0",
+      "auteur": "James Ray Cock, Amal Kumar",
+      "page": "https://polyhaven.com/a/modular_chainlink_fence"
+    },
+    {
+      "nom": "Stone Fire Pit",
+      "dossier": "polyhaven-stone-fire-pit",
+      "licence": "CC0",
+      "auteur": "Sebastian Platen",
+      "page": "https://polyhaven.com/a/stone_fire_pit"
+    },
+    {
+      "nom": "Rollershutter Window 01",
+      "dossier": "polyhaven-rollershutter-window-01",
+      "licence": "CC0",
+      "auteur": "MP",
+      "page": "https://polyhaven.com/a/rollershutter_window_01"
+    },
+    {
+      "nom": "Large Castle Door",
+      "dossier": "polyhaven-large-castle-door",
+      "licence": "CC0",
+      "auteur": "Tina",
+      "page": "https://polyhaven.com/a/large_castle_door"
+    },
+    {
+      "nom": "Modular Fire Escape",
+      "dossier": "polyhaven-modular-fire-escape",
+      "licence": "CC0",
+      "auteur": "Juniix",
+      "page": "https://polyhaven.com/a/modular_fire_escape"
+    },
+    {
+      "nom": "Rollershutter Window 02",
+      "dossier": "polyhaven-rollershutter-window-02",
+      "licence": "CC0",
+      "auteur": "MP",
+      "page": "https://polyhaven.com/a/rollershutter_window_02"
+    },
+    {
+      "nom": "Modular Urban Apartments Facade",
+      "dossier": "polyhaven-modular-urban-apartments-facade",
+      "licence": "CC0",
+      "auteur": "James Ray Cock",
+      "page": "https://polyhaven.com/a/modular_urban_apartments_facade"
+    },
+    {
+      "nom": "Cyberpunk Building",
+      "dossier": "sketchfab-cyberpunk-building-e79154",
+      "licence": "CC BY",
+      "auteur": "igor.tesV",
+      "page": "https://sketchfab.com/3d-models/none-e79154e588bd4a6c84fa07e9a53f3ff9"
+    },
+    {
+      "nom": "LOWPOLY CITY STREET PACK BUILDINGS STYLIZED",
+      "dossier": "sketchfab-lowpoly-city-street-pack-buildings-stylized-8e1ba8",
+      "licence": "CC BY",
+      "auteur": "haykel-shaba",
+      "page": "https://sketchfab.com/3d-models/none-8e1ba8a437c4460eaaa643953eaf79d0"
+    },
+    {
+      "nom": "Cyberpunk Building",
+      "dossier": "sketchfab-cyberpunk-building-ea47fe",
+      "licence": "CC BY",
+      "auteur": "nicolasodorizi",
+      "page": "https://sketchfab.com/3d-models/none-ea47fe50149d42298b19a839538737d4"
+    },
+    {
+      "nom": "Cyberpunk Building",
+      "dossier": "sketchfab-cyberpunk-building-0b12a1",
+      "licence": "CC BY",
+      "auteur": "Computer Geek",
+      "page": "https://sketchfab.com/3d-models/none-0b12a1eb1fc143ce875bfae633b9c4cc"
+    },
+    {
+      "nom": "cyberpunk building",
+      "dossier": "sketchfab-cyberpunk-building-cf7551",
+      "licence": "CC BY",
+      "auteur": "420devil",
+      "page": "https://sketchfab.com/3d-models/none-cf75511ebb9a4b248f2353bd69a434a4"
+    },
+    {
+      "nom": "Cyberpunk building",
+      "dossier": "sketchfab-cyberpunk-building-3a53e2",
+      "licence": "CC BY",
+      "auteur": "A9908244",
+      "page": "https://sketchfab.com/3d-models/none-3a53e2b0bf62421fb88d230cc1825186"
+    },
+    {
+      "nom": "Cyberpunk building test",
+      "dossier": "sketchfab-cyberpunk-building-test-92a9fa",
+      "licence": "CC BY",
+      "auteur": "ul1tka",
+      "page": "https://sketchfab.com/3d-models/none-92a9fab2c7e64bccbc0511be0096994e"
+    },
+    {
+      "nom": "G1 Cyberpunk Building",
+      "dossier": "sketchfab-g1-cyberpunk-building-2c0bfa",
+      "licence": "CC BY",
+      "auteur": "AL3K",
+      "page": "https://sketchfab.com/3d-models/none-2c0bfaf01ac3433181acd6e59ce47119"
+    }
+  ]
+}
