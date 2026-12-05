@@ -1,0 +1,73 @@
+{
+  "recherche": "neon sign",
+  "notes": [
+    "Summer Engine sans SUMMER_TOKEN : collections publiques seulement (pas de recherche libre).",
+    "Summer Engine : 8 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Marker sign",
+      "dossier": "summer-marker-sign-38be38",
+      "licence": "CC0",
+      "auteur": "Ash Patel",
+      "page": "https://www.summerengine.com/asset-store/marker-sign-8e0de4a9",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Vinewood Steel Sign",
+      "dossier": "summer-vinewood-steel-sign-78212b",
+      "licence": "CC0",
+      "auteur": "zzz",
+      "page": "https://www.summerengine.com/asset-store/vinewood-steel-sign-b2bc095a",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Worn Post Apocalyptic Revolver",
+      "dossier": "summer-worn-post-apocalyptic-revolver-9d03a0",
+      "licence": "CC0",
+      "auteur": "Jhonatan Valenzuela",
+      "page": "https://www.summerengine.com/asset-store/worn-post-apocalyptic-revolver-7646a4e6",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Worn Post Apocalyptic Pistol",
+      "dossier": "summer-worn-post-apocalyptic-pistol-3c4c4a",
+      "licence": "CC0",
+      "auteur": "Jhonatan Valenzuela",
+      "page": "https://www.summerengine.com/asset-store/worn-post-apocalyptic-pistol-2ba9664f",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Post Apocalyptic Wasteland House",
+      "dossier": "summer-post-apocalyptic-wasteland-house-09e868",
+      "licence": "CC0",
+      "auteur": "Livio Tscharner",
+      "page": "https://www.summerengine.com/asset-store/post-apocalyptic-wasteland-house-92ebe990",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Post Apocalyptic Wasteland Well",
+      "dossier": "summer-post-apocalyptic-wasteland-well-b308b1",
+      "licence": "CC0",
+      "auteur": "Livio Tscharner",
+      "page": "https://www.summerengine.com/asset-store/post-apocalyptic-wasteland-well-bc549b82",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Post Apocalyptic Supply Vending Machine",
+      "dossier": "summer-post-apocalyptic-supply-vending-machine-1f3af7",
+      "licence": "CC0",
+      "auteur": "user_5a14609a",
+      "page": "https://www.summerengine.com/asset-store/post-apocalyptic-supply-vending-machine-fc4b1a4d",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Signature Frontier Forest Tree, Model",
+      "dossier": "summer-signature-frontier-forest-tree-model-72552e",
+      "licence": "CC0",
+      "auteur": "jordan bonnici",
+      "page": "https://www.summerengine.com/asset-store/signature-frontier-forest-tree-model-0ee98058",
+      "source": "Summer Engine Asset Store"
+    }
+  ]
+}
