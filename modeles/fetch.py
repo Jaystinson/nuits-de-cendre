@@ -149,6 +149,28 @@ def _summer_recherche_officielle(query):
     return out
 
 
+# Les collections publiques de Summer sont par thèmes : on relie les mots courants à ces thèmes.
+SUMMER_THEMES = {
+    "bar": ["lights-lamps", "signs", "food-items", "crates-barrels", "doors"],
+    "club": ["lights-lamps", "signs", "panels", "controls-gamepad"],
+    "nightclub": ["lights-lamps", "signs", "panels"],
+    "neon": ["signs", "lights-lamps", "panels"],
+    "sign": ["signs", "flags-banners"],
+    "lamp": ["lights-lamps"], "light": ["lights-lamps"],
+    "room": ["doors", "windows", "lights-lamps", "stairs-ladders", "wood"],
+    "bedroom": ["doors", "windows", "lights-lamps", "wood"],
+    "furniture": ["doors", "windows", "lights-lamps", "wood", "crates-barrels"],
+    "cyberpunk": ["buildings", "signs", "lights-lamps", "robots-mechs", "pipes", "panels"],
+    "building": ["buildings", "windows", "doors", "towers"],
+    "city": ["buildings", "vehicles-cars", "signs", "lights-lamps", "town-village"],
+    "street": ["vehicles-cars", "lights-lamps", "signs", "fences", "buildings"],
+    "car": ["vehicles-cars"], "vehicle": ["vehicles-cars"],
+    "character": ["characters-npcs", "enemies"], "npc": ["characters-npcs"],
+    "robot": ["robots-mechs"], "weapon": ["melee-weapons", "ammo-explosives"],
+    "food": ["food-items"], "door": ["doors"], "window": ["windows"],
+}
+
+
 def _summer_collections(words):
     """Sans compte : collections publiques de l'Asset Store dont le thème correspond aux mots."""
     cat = get(f"{SUMMER}/llms-asset-store.txt").decode("utf-8", "replace")
@@ -158,7 +180,17 @@ def _summer_collections(words):
         score = sum(bool(re.search(r'\b' + re.escape(w) + r's?\b', texte)) for w in words)
         if score:
             hubs.append((score, url))
-    urls = [u for _, u in sorted(hubs, reverse=True)[:4]] + [f"{SUMMER}/asset-store/3d-models"]
+    theme = []
+    for w in words:
+        for sl in SUMMER_THEMES.get(w.rstrip("s") if w.rstrip("s") in SUMMER_THEMES else w, []):
+            u = f"{SUMMER}/asset-store/c/{sl}"
+            if u not in theme:
+                theme.append(u)
+    urls = theme[:6]
+    for _, u in sorted(hubs, reverse=True):
+        if u not in urls and len(urls) < 8:
+            urls.append(u)
+    urls.append(f"{SUMMER}/asset-store/3d-models")
     vus, out = set(), []
     motif = re.compile(r'"asset":\{"id":"([^"]+)","slug":"([^"]+)","title":"([^"]*)","assetType":"(\w+)",'
                        r'"fileUrl":"([^"]+)"[^}]*?"licenseType":"(\w+)"')
