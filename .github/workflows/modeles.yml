@@ -13,6 +13,7 @@ jobs:
       - run: python3 modeles/fetch.py
         env:
           SKETCHFAB_TOKEN: ${{ secrets.SKETCHFAB_TOKEN }}
+          SUMMER_TOKEN: ${{ secrets.SUMMER_TOKEN }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

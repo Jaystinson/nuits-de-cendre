@@ -1,14 +1,24 @@
 #!/usr/bin/env python3
 """Cherche et télécharge des modèles 3D libres décrits dans modeles/demande.json.
 
-Sources : Poly Haven (CC0, sans compte) et Sketchfab (si le secret
-SKETCHFAB_TOKEN existe ; modèles téléchargeables sous CC0 ou CC BY seulement).
+Sources, par ordre de priorité :
+1. Sketchfab (si le secret SKETCHFAB_TOKEN existe ; modèles téléchargeables sous CC0 ou CC BY) ;
+2. Summer Engine, Asset Store (CC0 ou CC BY 4.0, gratuit) :
+   - avec le secret SUMMER_TOKEN : recherche officielle de la bibliothèque (mots et sens), la même
+     que le MCP et le CLI `summer-engine` (gratuite, limitée en nombre de recherches) ;
+   - sans : collections publiques de l'Asset Store dont le thème correspond à la recherche ;
+3. Poly Haven (CC0, sans compte), seulement pour compléter s'il manque des modèles.
+
+demande.json : {"recherche": "...", "nombre": 5, "dossier": "...",
+                "sources": ["sketchfab", "summer", "polyhaven"]}  (« sources » est facultatif)
 """
 import io, json, os, re, sys, urllib.parse, urllib.request, zipfile
 from pathlib import Path
 
 UA = {"User-Agent": "modeles-jaystinson/1.0 (usage personnel)"}
 TOKEN = os.environ.get("SKETCHFAB_TOKEN", "").strip()
+SUMMER_TOKEN = os.environ.get("SUMMER_TOKEN", "").strip()
+SUMMER = "https://www.summerengine.com"
 MAX_BYTES = 40 * 1024 * 1024  # par modèle
 
 
@@ -106,26 +116,137 @@ def sketchfab(query, limit, out):
     return done
 
 
+def _summer_auteur(page):
+    """Auteur d'un asset Summer, lu dans les données structurées de sa page publique."""
+    try:
+        html = get(page).decode("utf-8", "replace")
+        m = re.search(r'"creditText":"([^"]+)"', html)
+        return m.group(1) if m else ""
+    except Exception:
+        return ""
+
+
+def _summer_licence(valeur):
+    v = (valeur or "").lower()
+    if "by" in v:
+        return "CC BY 4.0"
+    if v in ("", "free", "cc0", "cc0-1.0", "public"):
+        return "CC0"  # « Free » sur l'Asset Store = CC0 (docs Summer, Asset Licenses)
+    return None  # privé ou inconnu : ignoré
+
+
+def _summer_recherche_officielle(query):
+    params = urllib.parse.urlencode({"query": query, "assetType": "3d_model", "limit": 20, "source": "library"})
+    data = get_json(f"{SUMMER}/api/mcp/assets?{params}",
+                    {"Authorization": f"Bearer {SUMMER_TOKEN}", "X-Summer-Client": "summer-cli"})
+    items = data.get("assets") or data.get("items") or (data.get("result") or {}).get("items") or []
+    out = []
+    for a in items:
+        out.append({"id": a.get("assetId") or a.get("id"), "slug": a.get("slug"), "titre": a.get("title", ""),
+                    "type": a.get("type") or a.get("assetType"), "url": a.get("fileUrl"),
+                    "licence": a.get("license") or a.get("licenseType"),
+                    "auteur": a.get("creditText") or a.get("creator") or a.get("author") or ""})
+    return out
+
+
+def _summer_collections(words):
+    """Sans compte : collections publiques de l'Asset Store dont le thème correspond aux mots."""
+    cat = get(f"{SUMMER}/llms-asset-store.txt").decode("utf-8", "replace")
+    hubs = []
+    for titre, url, desc in re.findall(r"- \[([^\]]+)\]\((https://www\.summerengine\.com/asset-store/c/[a-z0-9-]+)\):([^\n]*)", cat):
+        texte = (titre + " " + desc).lower()
+        score = sum(w in texte for w in words)
+        if score:
+            hubs.append((score, url))
+    urls = [u for _, u in sorted(hubs, reverse=True)[:4]] + [f"{SUMMER}/asset-store/3d-models"]
+    vus, out = set(), []
+    motif = re.compile(r'"asset":\{"id":"([^"]+)","slug":"([^"]+)","title":"([^"]*)","assetType":"(\w+)",'
+                       r'"fileUrl":"([^"]+)"[^}]*?"licenseType":"(\w+)"')
+    for rang, url in enumerate(urls):
+        try:
+            html = get(url).decode("utf-8", "replace").replace('\\"', '"')
+        except Exception as e:
+            print(f"Summer : collection {url} ignorée : {e}")
+            continue
+        for aid, slug, titre, typ, furl, lic in motif.findall(html):
+            if aid in vus:
+                continue
+            vus.add(aid)
+            score = sum(w in titre.lower() for w in words)
+            # Un asset d'une collection pertinente compte un peu même si son titre ne cite pas les mots.
+            pertinence = score * 2 + (1 if rang < len(urls) - 1 else 0)
+            if pertinence:
+                out.append((pertinence, {"id": aid, "slug": slug, "titre": titre, "type": typ, "url": furl,
+                                         "licence": lic, "auteur": ""}))
+    return [a for _, a in sorted(out, key=lambda x: -x[0])]
+
+
+def summer(query, words, limit, out):
+    mode = "recherche officielle" if SUMMER_TOKEN else "collections publiques"
+    candidats = _summer_recherche_officielle(query) if SUMMER_TOKEN else _summer_collections(words)
+    print(f"Summer Engine ({mode}) : {len(candidats)} candidat(s)")
+    done = []
+    for a in candidats:
+        if len(done) >= limit:
+            break
+        url = a.get("url") or ""
+        licence = _summer_licence(a.get("licence"))
+        if a.get("type") not in (None, "3d_model") or not licence:
+            continue
+        if not re.search(r"\.(glb|gltf)(\?|$)", url, re.I) and "/api/media/assets/" not in url:
+            continue
+        try:
+            data = get(url)
+            if data[:4] != b"glTF":
+                continue  # on ne garde que les GLB binaires
+            page = f"{SUMMER}/asset-store/{a['slug']}" if a.get("slug") else f"{SUMMER}/asset-store"
+            base = out / f"summer-{slug(a['titre'])}-{str(a['id'])[:6]}"
+            base.mkdir(parents=True, exist_ok=True)
+            save(base, "modele.glb", data)
+            auteur = a.get("auteur") or (_summer_auteur(page) if a.get("slug") else "")
+            done.append({"nom": a["titre"], "dossier": base.name, "licence": licence,
+                         "auteur": auteur, "page": page, "source": "Summer Engine Asset Store"})
+        except Exception as e:
+            print(f"Summer {a.get('id')} ignoré : {e}")
+    return done
+
+
 def main():
     req = json.loads(Path("modeles/demande.json").read_text(encoding="utf-8"))
     query = req["recherche"]
     limit = max(1, min(int(req.get("nombre", 5)), 10))
+    voulues = [x.lower() for x in req.get("sources", ["sketchfab", "summer", "polyhaven"])]
     out = Path("modeles/bibliotheque") / slug(req.get("dossier", query))
     out.mkdir(parents=True, exist_ok=True)
     words = query.lower().split()
     found, notes = [], []
-    sources = [("Poly Haven", lambda: polyhaven(words, limit, out))]
-    if TOKEN:
-        sources.append(("Sketchfab", lambda: sketchfab(query, limit, out)))
-    else:
-        notes.append("Sketchfab non utilisé : secret SKETCHFAB_TOKEN absent.")
-    for name, run in sources:
+    # Sources prioritaires : Sketchfab et Summer Engine, chacune jusqu'à « nombre » modèles.
+    prioritaires = []
+    if "sketchfab" in voulues:
+        if TOKEN:
+            prioritaires.append(("Sketchfab", lambda: sketchfab(query, limit, out)))
+        else:
+            notes.append("Sketchfab non utilisé : secret SKETCHFAB_TOKEN absent.")
+    if "summer" in voulues:
+        prioritaires.append(("Summer Engine", lambda: summer(query, words, limit, out)))
+        if not SUMMER_TOKEN:
+            notes.append("Summer Engine sans SUMMER_TOKEN : collections publiques seulement (pas de recherche libre).")
+    for name, run in prioritaires:
         try:
             result = run()
             found += result
             notes.append(f"{name} : {len(result)} modèle(s).")
         except Exception as e:
             notes.append(f"{name} en échec : {e}")
+    # Poly Haven en complément seulement.
+    manque = limit - len(found)
+    if "polyhaven" in voulues and manque > 0:
+        try:
+            result = polyhaven(words, manque, out)
+            found += result
+            notes.append(f"Poly Haven (complément) : {len(result)} modèle(s).")
+        except Exception as e:
+            notes.append(f"Poly Haven en échec : {e}")
     (out / "resultat.json").write_text(
         json.dumps({"recherche": query, "notes": notes, "modeles": found}, ensure_ascii=False, indent=2),
         encoding="utf-8")
