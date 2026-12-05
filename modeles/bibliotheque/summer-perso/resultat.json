@@ -1,0 +1,89 @@
+{
+  "recherche": "character",
+  "notes": [
+    "Summer Engine sans SUMMER_TOKEN : collections publiques seulement (pas de recherche libre).",
+    "Summer Engine : 10 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "3D Survival Character",
+      "dossier": "summer-3d-survival-character-9dc01f",
+      "licence": "CC0",
+      "auteur": "galeguinho souza",
+      "page": "https://www.summerengine.com/asset-store/3d-survival-character-256b441e",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Blocky Voxel Character",
+      "dossier": "summer-blocky-voxel-character-61cd8d",
+      "licence": "CC0",
+      "auteur": "Zachary Froelicher",
+      "page": "https://www.summerengine.com/asset-store/blocky-voxel-character-cdb290c6",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "hero_base",
+      "dossier": "summer-hero-base-921563",
+      "licence": "CC0",
+      "auteur": "Viorel Alexeiciuc",
+      "page": "https://www.summerengine.com/asset-store/hero-base-fcd67659",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Hero 6-head dark",
+      "dossier": "summer-hero-6-head-dark-e51860",
+      "licence": "CC BY 4.0",
+      "auteur": "Viorel Alexeiciuc",
+      "page": "https://www.summerengine.com/asset-store/hero-6-head-dark-65d21bb9",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "ElswordHero",
+      "dossier": "summer-elswordhero-5735ba",
+      "licence": "CC BY 4.0",
+      "auteur": "Jr J",
+      "page": "https://www.summerengine.com/asset-store/elswordhero-63b6ad49",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Unarmored Hero",
+      "dossier": "summer-unarmored-hero-2bc5ee",
+      "licence": "CC BY 4.0",
+      "auteur": "jpettis",
+      "page": "https://www.summerengine.com/asset-store/unarmored-hero-3cc04047",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Low-Poly Open World Hero Knight",
+      "dossier": "summer-low-poly-open-world-hero-knight-4dc319",
+      "licence": "CC BY 4.0",
+      "auteur": "Artur Rozycki",
+      "page": "https://www.summerengine.com/asset-store/low-poly-open-world-hero-knight-63890012",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Stylized Survivor Hero",
+      "dossier": "summer-stylized-survivor-hero-1cb0cd",
+      "licence": "CC BY 4.0",
+      "auteur": "Ryan",
+      "page": "https://www.summerengine.com/asset-store/stylized-survivor-hero-03d04db1",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Web Hero",
+      "dossier": "summer-web-hero-47fda7",
+      "licence": "CC BY 4.0",
+      "auteur": "Arjav Mishra",
+      "page": "https://www.summerengine.com/asset-store/web-hero-a283c68e",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Zombie",
+      "dossier": "summer-zombie-8ff3f6",
+      "licence": "CC BY 4.0",
+      "auteur": "NorteAoSul",
+      "page": "https://www.summerengine.com/asset-store/zombie-65985b45",
+      "source": "Summer Engine Asset Store"
+    }
+  ]
+}
