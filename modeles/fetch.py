@@ -128,7 +128,7 @@ def _summer_auteur(page):
 
 def _summer_licence(valeur):
     v = (valeur or "").lower()
-    if "by" in v:
+    if "by" in v or "attribution" in v:
         return "CC BY 4.0"
     if v in ("", "free", "cc0", "cc0-1.0", "public"):
         return "CC0"  # « Free » sur l'Asset Store = CC0 (docs Summer, Asset Licenses)
