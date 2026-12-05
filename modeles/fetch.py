@@ -155,7 +155,7 @@ def _summer_collections(words):
     hubs = []
     for titre, url, desc in re.findall(r"- \[([^\]]+)\]\((https://www\.summerengine\.com/asset-store/c/[a-z0-9-]+)\):([^\n]*)", cat):
         texte = (titre + " " + desc).lower()
-        score = sum(w in texte for w in words)
+        score = sum(bool(re.search(r'\b' + re.escape(w) + r's?\b', texte)) for w in words)
         if score:
             hubs.append((score, url))
     urls = [u for _, u in sorted(hubs, reverse=True)[:4]] + [f"{SUMMER}/asset-store/3d-models"]
@@ -172,7 +172,7 @@ def _summer_collections(words):
             if aid in vus:
                 continue
             vus.add(aid)
-            score = sum(w in titre.lower() for w in words)
+            score = sum(bool(re.search(r'\b' + re.escape(w) + r's?\b', titre.lower())) for w in words)
             # Un asset d'une collection pertinente compte un peu même si son titre ne cite pas les mots.
             pertinence = score * 2 + (1 if rang < len(urls) - 1 else 0)
             if pertinence:
