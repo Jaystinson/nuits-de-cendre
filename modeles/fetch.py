@@ -185,19 +185,20 @@ def summer(query, words, limit, out):
     mode = "recherche officielle" if SUMMER_TOKEN else "collections publiques"
     candidats = _summer_recherche_officielle(query) if SUMMER_TOKEN else _summer_collections(words)
     print(f"Summer Engine ({mode}) : {len(candidats)} candidat(s)")
-    done = []
+    done, refus = [], {}
     for a in candidats:
         if len(done) >= limit:
             break
-        url = a.get("url") or ""
+        url = (a.get("url") or "").replace("\\u0026", "&").replace("\\/", "/")
         licence = _summer_licence(a.get("licence"))
         if a.get("type") not in (None, "3d_model") or not licence:
-            continue
-        if not re.search(r"\.(glb|gltf)(\?|$)", url, re.I) and "/api/media/assets/" not in url:
+            refus[f"type/licence {a.get('type')}/{a.get('licence')}"] = refus.get(f"type/licence {a.get('type')}/{a.get('licence')}", 0) + 1
             continue
         try:
             data = get(url)
             if data[:4] != b"glTF":
+                cle = f"pas un GLB ({data[:4]!r}) ex. {url[:90]}"
+                refus[cle] = refus.get(cle, 0) + 1
                 continue  # on ne garde que les GLB binaires
             page = f"{SUMMER}/asset-store/{a['slug']}" if a.get("slug") else f"{SUMMER}/asset-store"
             base = out / f"summer-{slug(a['titre'])}-{str(a['id'])[:6]}"
@@ -207,7 +208,9 @@ def summer(query, words, limit, out):
             done.append({"nom": a["titre"], "dossier": base.name, "licence": licence,
                          "auteur": auteur, "page": page, "source": "Summer Engine Asset Store"})
         except Exception as e:
-            print(f"Summer {a.get('id')} ignoré : {e}")
+            print(f"Summer {a.get('id')} ignoré : {e} ({url[:90]})")
+    for cle, n in refus.items():
+        print(f"Summer refusés : {n} × {cle}")
     return done
 
 
