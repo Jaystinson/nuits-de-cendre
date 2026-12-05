@@ -1,0 +1,73 @@
+{
+  "recherche": "bedroom",
+  "notes": [
+    "Summer Engine sans SUMMER_TOKEN : collections publiques seulement (pas de recherche libre).",
+    "Summer Engine : 8 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "v2 window_bench",
+      "dossier": "summer-v2-window-bench-53c98c",
+      "licence": "CC0",
+      "auteur": "user_9ab9fed8",
+      "page": "https://www.summerengine.com/asset-store/v2-window-bench-9830492e",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Red brick wall with window",
+      "dossier": "summer-red-brick-wall-with-window-7cd2e7",
+      "licence": "CC0",
+      "auteur": "Timo Huijzendveld",
+      "page": "https://www.summerengine.com/asset-store/image-to-game-asset-dbba206f",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Grey Brick Wall With Broken Window",
+      "dossier": "summer-grey-brick-wall-with-broken-window-cce6dc",
+      "licence": "CC0",
+      "auteur": "Timo Huijzendveld",
+      "page": "https://www.summerengine.com/asset-store/image-to-game-asset-32620dd8",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Broken Window Glass",
+      "dossier": "summer-broken-window-glass-0d568f",
+      "licence": "CC0",
+      "auteur": "Dominik Friedrich",
+      "page": "https://www.summerengine.com/asset-store/broken-window-glass-6b976a5d",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "t5v5_wall_basement_window",
+      "dossier": "summer-t5v5-wall-basement-window-74fd04",
+      "licence": "CC0",
+      "auteur": "Dominik Friedrich",
+      "page": "https://www.summerengine.com/asset-store/t5v5-wall-basement-window-77affa81",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "t5v5_wall_boarded_window",
+      "dossier": "summer-t5v5-wall-boarded-window-83ae31",
+      "licence": "CC0",
+      "auteur": "Dominik Friedrich",
+      "page": "https://www.summerengine.com/asset-store/t5v5-wall-boarded-window-527c6817",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "t5v5_wall_glassblock_window",
+      "dossier": "summer-t5v5-wall-glassblock-window-5de7c2",
+      "licence": "CC0",
+      "auteur": "Dominik Friedrich",
+      "page": "https://www.summerengine.com/asset-store/t5v5-wall-glassblock-window-adef5a46",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "t5v5_wall_barred_window_c",
+      "dossier": "summer-t5v5-wall-barred-window-c-2d061a",
+      "licence": "CC0",
+      "auteur": "Dominik Friedrich",
+      "page": "https://www.summerengine.com/asset-store/t5v5-wall-barred-window-c-addc0f88",
+      "source": "Summer Engine Asset Store"
+    }
+  ]
+}
