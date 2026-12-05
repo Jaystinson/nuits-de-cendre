@@ -2,7 +2,72 @@
   "recherche": "cyberpunk bar",
   "notes": [
     "Summer Engine sans SUMMER_TOKEN : collections publiques seulement (pas de recherche libre).",
-    "Summer Engine : 0 modèle(s)."
+    "Summer Engine : 8 modèle(s)."
   ],
-  "modeles": []
+  "modeles": [
+    {
+      "nom": "psx industrial pack BarrelWater",
+      "dossier": "summer-psx-industrial-pack-barrelwater-500138",
+      "licence": "CC BY 4.0",
+      "auteur": "goldenranger915",
+      "page": "https://www.summerengine.com/asset-store/library-psx-industrial-pack-barrel-water",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Ps1 - Double Barrel shotgun 1840",
+      "dossier": "summer-ps1-double-barrel-shotgun-1840-62ba2b",
+      "licence": "CC BY 4.0",
+      "auteur": "goldenranger915",
+      "page": "https://www.summerengine.com/asset-store/library-ps1-double-barrel-shotgun-1840",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "psx industrial pack BarrelOil",
+      "dossier": "summer-psx-industrial-pack-barreloil-9c665e",
+      "licence": "CC BY 4.0",
+      "auteur": "goldenranger915",
+      "page": "https://www.summerengine.com/asset-store/library-psx-industrial-pack-barrel-oil",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "psx industrial pack BarrelWine",
+      "dossier": "summer-psx-industrial-pack-barrelwine-fd732d",
+      "licence": "CC BY 4.0",
+      "auteur": "goldenranger915",
+      "page": "https://www.summerengine.com/asset-store/library-psx-industrial-pack-barrel-wine",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "modular containers and barrells pack game ready Cube.001 335",
+      "dossier": "summer-modular-containers-and-barrells-pack-game-ready-cu-3bb4f7",
+      "licence": "CC BY 4.0",
+      "auteur": "goldenranger915",
+      "page": "https://www.summerengine.com/asset-store/library-modular-containers-and-barrells-pack-game-ready-cube-001-335",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "modular containers and barrells pack game ready Cylinder 328",
+      "dossier": "summer-modular-containers-and-barrells-pack-game-ready-cy-5e86be",
+      "licence": "CC BY 4.0",
+      "auteur": "goldenranger915",
+      "page": "https://www.summerengine.com/asset-store/library-modular-containers-and-barrells-pack-game-ready-cylinder-328",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "modular containers and barrells pack game ready Cylinder.005 333",
+      "dossier": "summer-modular-containers-and-barrells-pack-game-ready-cy-7636f5",
+      "licence": "CC BY 4.0",
+      "auteur": "goldenranger915",
+      "page": "https://www.summerengine.com/asset-store/library-modular-containers-and-barrells-pack-game-ready-cylinder-005-333",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "modular containers and barrells pack game ready container.004 324",
+      "dossier": "summer-modular-containers-and-barrells-pack-game-ready-co-abffc7",
+      "licence": "CC BY 4.0",
+      "auteur": "goldenranger915",
+      "page": "https://www.summerengine.com/asset-store/library-modular-containers-and-barrells-pack-game-ready-container-004-324",
+      "source": "Summer Engine Asset Store"
+    }
+  ]
 }
