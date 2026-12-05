@@ -2,7 +2,72 @@
   "recherche": "bar",
   "notes": [
     "Summer Engine sans SUMMER_TOKEN : collections publiques seulement (pas de recherche libre).",
-    "Summer Engine : 0 modèle(s)."
+    "Summer Engine : 8 modèle(s)."
   ],
-  "modeles": []
+  "modeles": [
+    {
+      "nom": "Last Light Lightglass shard cluster",
+      "dossier": "summer-last-light-lightglass-shard-cluster-6e72cb",
+      "licence": "CC0",
+      "auteur": "user_d72322dc",
+      "page": "https://www.summerengine.com/asset-store/last-light-lightglass-shard-cluster-16df2a63",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Single candlestick",
+      "dossier": "summer-single-candlestick-aff297",
+      "licence": "CC0",
+      "auteur": "goldenranger915",
+      "page": "https://www.summerengine.com/asset-store/library-candleholder-c",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Lumen Light Alien",
+      "dossier": "summer-lumen-light-alien-5783de",
+      "licence": "CC0",
+      "auteur": "Ruben Contreras",
+      "page": "https://www.summerengine.com/asset-store/lumen-light-alien-6d0caa7c",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Arcane Crystal Street Lamp",
+      "dossier": "summer-arcane-crystal-street-lamp-809426",
+      "licence": "CC0",
+      "auteur": "Elfy Constant",
+      "page": "https://www.summerengine.com/asset-store/arcane-crystal-street-lamp-60163305",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Belt Fed Light Machine Gun",
+      "dossier": "summer-belt-fed-light-machine-gun-01aef7",
+      "licence": "CC0",
+      "auteur": "cursed",
+      "page": "https://www.summerengine.com/asset-store/belt-fed-light-machine-gun-78f7215c",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Hooded Lantern Caretaker",
+      "dossier": "summer-hooded-lantern-caretaker-c4b79a",
+      "licence": "CC0",
+      "auteur": "Logan Brazão Venâncio",
+      "page": "https://www.summerengine.com/asset-store/hooded-lantern-caretaker-785f22c5",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Worn Post Apocalyptic Revolver",
+      "dossier": "summer-worn-post-apocalyptic-revolver-9d03a0",
+      "licence": "CC0",
+      "auteur": "Jhonatan Valenzuela",
+      "page": "https://www.summerengine.com/asset-store/worn-post-apocalyptic-revolver-7646a4e6",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Worn Post Apocalyptic Pistol",
+      "dossier": "summer-worn-post-apocalyptic-pistol-3c4c4a",
+      "licence": "CC0",
+      "auteur": "Jhonatan Valenzuela",
+      "page": "https://www.summerengine.com/asset-store/worn-post-apocalyptic-pistol-2ba9664f",
+      "source": "Summer Engine Asset Store"
+    }
+  ]
 }
