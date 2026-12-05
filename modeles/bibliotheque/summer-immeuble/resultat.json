@@ -1,0 +1,73 @@
+{
+  "recherche": "cyberpunk building",
+  "notes": [
+    "Summer Engine sans SUMMER_TOKEN : collections publiques seulement (pas de recherche libre).",
+    "Summer Engine : 8 modèle(s)."
+  ],
+  "modeles": [
+    {
+      "nom": "Gas Station Building",
+      "dossier": "summer-gas-station-building-f8d9d2",
+      "licence": "CC0",
+      "auteur": "Sibdyg vh",
+      "page": "https://www.summerengine.com/asset-store/gas-station-building-ce0d40c2",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Realistic City Building Kit",
+      "dossier": "summer-realistic-city-building-kit-91065f",
+      "licence": "CC0",
+      "auteur": "Pavel",
+      "page": "https://www.summerengine.com/asset-store/realistic-city-building-kit-6077ba88",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Low Poly Apartment Building",
+      "dossier": "summer-low-poly-apartment-building-c31548",
+      "licence": "CC0",
+      "auteur": "Shaggy Ishere",
+      "page": "https://www.summerengine.com/asset-store/low-poly-apartment-building-905487d8",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "Low Poly Bank Building",
+      "dossier": "summer-low-poly-bank-building-154aa0",
+      "licence": "CC0",
+      "auteur": "Shaggy Ishere",
+      "page": "https://www.summerengine.com/asset-store/low-poly-bank-building-8933f662",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "sci fi buildings pack gltfNode 11.006 6",
+      "dossier": "summer-sci-fi-buildings-pack-gltfnode-11-006-6-33765f",
+      "licence": "CC BY 4.0",
+      "auteur": "goldenranger915",
+      "page": "https://www.summerengine.com/asset-store/library-sci-fi-buildings-pack-gltf-node-11-006-6",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "sci fi buildings pack gltfNode 11.003 3",
+      "dossier": "summer-sci-fi-buildings-pack-gltfnode-11-003-3-48b5b7",
+      "licence": "CC BY 4.0",
+      "auteur": "goldenranger915",
+      "page": "https://www.summerengine.com/asset-store/library-sci-fi-buildings-pack-gltf-node-11-003-3",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "sci fi buildings pack gltfNode 11.002 2",
+      "dossier": "summer-sci-fi-buildings-pack-gltfnode-11-002-2-08e1ce",
+      "licence": "CC BY 4.0",
+      "auteur": "goldenranger915",
+      "page": "https://www.summerengine.com/asset-store/library-sci-fi-buildings-pack-gltf-node-11-002-2",
+      "source": "Summer Engine Asset Store"
+    },
+    {
+      "nom": "buildings ps1 asset pack Plane.018",
+      "dossier": "summer-buildings-ps1-asset-pack-plane-018-2150b1",
+      "licence": "CC BY 4.0",
+      "auteur": "goldenranger915",
+      "page": "https://www.summerengine.com/asset-store/library-buildings-ps1-asset-pack-plane-018",
+      "source": "Summer Engine Asset Store"
+    }
+  ]
+}
