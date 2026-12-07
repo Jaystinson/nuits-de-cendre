@@ -7,4 +7,6 @@
 2. **Sécurité** : ne demande, ne lis et n'affiche jamais un mot de passe, un jeton ou une clé
    (`~/.summer/auth-token`, secrets GitHub). Tout passe par un lien que l'utilisateur valide sur son téléphone.
 3. L'utilisateur est sur Android, sans ordinateur : explique simplement, en français, et demande le minimum.
-4. Ce dépôt (`nuits-de-cendre`, branche `bibliotheque-modeles`) télécharge les modèles 3D pour le jeu `Jaystinson/cybernight-mobile` ; le catalogue et les crédits sont dans ce dernier.
+4. **Toutes les modifications sont poussées sur `main`** sans que l'utilisateur ait à le demander (la branche
+   `bibliotheque-modeles` sert au workflow de téléchargement ; fusionner ensuite dans `main`).
+5. Ce dépôt (`nuits-de-cendre`, branche `bibliotheque-modeles`) télécharge les modèles 3D pour le jeu `Jaystinson/cybernight-mobile` ; le catalogue et les crédits sont dans ce dernier.
