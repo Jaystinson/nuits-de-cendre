@@ -10,3 +10,21 @@
 4. **Toutes les modifications sont poussées sur `main`** sans que l'utilisateur ait à le demander (la branche
    `bibliotheque-modeles` sert au workflow de téléchargement ; fusionner ensuite dans `main`).
 5. Ce dépôt (`nuits-de-cendre`, branche `bibliotheque-modeles`) télécharge les modèles 3D pour le jeu `Jaystinson/cybernight-mobile` ; le catalogue et les crédits sont dans ce dernier.
+
+
+## Kit commun à tous les dépôts (Sketchfab, Summer Engine, Ponytail)
+
+Ces outils sont les mêmes dans tous les dépôts de l'utilisateur (Jaystinson). Les garder alignés.
+
+1. **Accès aux outils** : au début de chaque session, le hook `outils/acces-session.sh` vérifie Summer Engine,
+   Sketchfab et Drive. S'il affiche `MANQUE`, rétablir l'accès avec `docs/acces_outils.md`, sans rien demander
+   d'autre à l'utilisateur que de valider un lien sur son téléphone. Ne jamais lire ni afficher un jeton ou une clé.
+2. **Modèles 3D** : chercher et télécharger soi-même, de façon autonome (Summer Engine, Sketchfab, Poly Haven).
+   Procédure : `docs/procedure_telechargement.md` ; outil : `tools/telecharger_modele.py`. Licences : CC0 ou CC BY
+   seulement, crédit noté dans le fichier de crédits du projet. Le téléchargement Sketchfab passe par le dépôt
+   `Jaystinson/nuits-de-cendre` (branche `bibliotheque-modeles`), qui porte les secrets et la bibliothèque (~2 Go) :
+   ne pas le supprimer. Adapter les chemins de sortie du script au dossier d'assets du projet (`assets/` ou `Assets/`).
+3. **Ponytail** : skill dans `.claude/skills/ponytail/`. Seulement pour les tâches de qualité secondaire
+   (prototypes jetables, scripts d'outils, tests rapides, données répétitives, correctifs triviaux). Jamais sur le
+   jeu lui-même (finition, gameplay, performances).
+4. **Mode caveman** : réponses brèves, résultat d'abord, faits gardés ; désactivé seulement par « stop caveman ».
