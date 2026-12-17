@@ -1,3 +1,10 @@
+> # MIGRATION (17/12/2026) : on travaille dans `Jaystinson/mon-atelier`
+> (ancien nom : `cybernight-mobile`). Valable pour Claude, Claude Code, Antigravity et toute autre IA.
+> - Avant de travailler : pousser le travail en cours, puis passer sur l'atelier (un dossier par projet, voir son `CLAUDE.md`). Ne plus développer dans les anciens dépôts.
+> - Si du travail d'ici n'est pas encore dans l'atelier (commits récents, autres branches), le copier dans le dossier du projet avant de continuer. Ne rien supprimer ici.
+> - Builds Unity : sur la VM Google Cloud `unity` de l'utilisateur, en priorité. **Ne pas lancer de CI GitHub Actions** (l'utilisateur est facturé) sauf demande explicite. Ajouter `[skip ci]` aux commits qui n'ont pas besoin de CI.
+> - Ne jamais faire dépenser d'argent à l'utilisateur.
+
 # Instructions pour Claude Code (lues au début de chaque conversation)
 
 1. **Avant toute réponse**, vérifie les accès aux outils : le hook `outils/acces-session.sh` s'est lancé au
