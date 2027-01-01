@@ -39,5 +39,5 @@ Ces outils sont les mêmes dans tous les dépôts de l'utilisateur (Jaystinson).
 ## Skill `/watch` : regarder des vidéos (ajouté le 01/01/2027, demande de l'utilisateur)
 Dans `.claude/skills/watch/` (https://github.com/bradautomates/claude-video, commit 03ceb42, MIT). Tire d'une vidéo des images horodatées et le texte parlé, à lire avant de répondre.
 - Fichier envoyé par l'utilisateur : `python3 .claude/skills/watch/scripts/watch.py <fichier> --engine local` (ffmpeg requis). Testé le 01/01/2027 : images OK ; sans sous-titres, transcription non testée avec le skill.
-- Lien YouTube : moteur `gemini` (clé `GEMINI_API_KEY`) ; il envoie le lien ou la vidéo à Google. **Pas encore testé.**
+- Lien YouTube : moteur `gemini` (clé `GEMINI_API_KEY`) ; il envoie le lien à Google. Testé le 01/01/2027 en session cloud : OK avec `WATCH_GEMINI_MODEL=gemini-3.5-flash-lite` (le modèle par défaut `gemini-3.7-flash` a répondu 3 fois « surchargé », erreur 503). La réponse vient de Gemini : Claude ne voit pas les images.
 - En session cloud, beaucoup de sites bloquent le téléchargement des vidéos.
